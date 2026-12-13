@@ -1,0 +1,79 @@
+{
+  "config": {
+    "family": "rnn_paper2019_fixed200_cpu",
+    "output_dir": "results/rnn_paper2019_fixed200_cpu_20261021",
+    "T_values": [
+      50,
+      100,
+      250
+    ],
+    "model_seeds": [
+      7,
+      17,
+      27
+    ],
+    "data_seed": 20191007,
+    "validation_seed": 20261013,
+    "test_seed": 20261008,
+    "epochs": 200,
+    "rhos": [
+      1,
+      0.99,
+      0.95,
+      0.9,
+      0.5,
+      0.2
+    ],
+    "betas": [
+      0.99,
+      0.95,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1,
+      0
+    ],
+    "coarse_w2": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55
+    ],
+    "extension_step": 0.05,
+    "fine_points": 5,
+    "target": 0.05,
+    "lr": 0.001,
+    "batch_size": 256,
+    "weight_decay": 0,
+    "project": "URT_wNN",
+    "entity": "rdces-chung-ang-university",
+    "preferred_device": "cpu"
+  },
+  "source_sha256": {
+    "configs/rnn_paper2019_fixed200_cpu_20261021.json": "099a74bb069343b7d5a215d7942dbfa534b6e46fd3a05348bf96c4ce76a2357b",
+    "/Users/joganghyeon/URT_wNN/scripts/run_rnn_paper2019_fixed200.py": "23b810e4414504be3ec3d05edb925502523e7fc657adea71f30d64befde620db",
+    "src/paper2019_rnn.py": "25110d542f168097f67046c188214da53f5f38e28c02230c37e3c64fefae27a0",
+    "src/data.py": "3b2e08dbe0193f9b9a5ee8e93c113629f12d487c918238099f955125d6e79796",
+    "src/train.py": "a65278ad860e4917c77f9d2cc0e5db0110595346120c776d261fb4f8d5ce29a6",
+    "src/evaluate.py": "7e20b02c57b9cc78c7974a61f579e6a534a713594c765670a0698a3e85ee8bdc",
+    "src/utils.py": "01d6c7756476361f023c63e34ce6712e54f7891e1b34b9532a7e8912dfced667",
+    "scripts/run_ann_paper2019.py": "21f1c3c132018e1db5d8e78ff1fd96b01dc18e3c4250731e154455e16749f62c"
+  },
+  "device": "cpu",
+  "git_sha": "dd29258a2c3d6baa2d9a3b9c15c1a979298c6ab9",
+  "selection": "absolute distance of cohort mean size to .05; tie lower w2",
+  "optimizer_decision": "Adam .001, batch256, weight_decay0, exactly200; no epoch gates",
+  "regression_decision": "degree1 OLS using broad/coarse and range extensions only; no clipping",
+  "training_reuse": "grid fits shared by training and validation; exact linear fits separate",
+  "test_selection": false,
+  "smoke": false
+}

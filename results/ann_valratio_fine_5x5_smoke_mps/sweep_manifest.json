@@ -1,0 +1,165 @@
+{
+  "sweep_config": {
+    "T_values": [
+      50,
+      100,
+      250
+    ],
+    "base_configs": {
+      "50": "configs/ann_smoke_50.yaml",
+      "100": "configs/ann_smoke_100.yaml",
+      "250": "configs/ann_smoke_250.yaml"
+    },
+    "data_seeds": [
+      42
+    ],
+    "model_seeds": [
+      7
+    ],
+    "output": {
+      "root_dir": "results"
+    },
+    "training_overrides": {
+      "early_stopping_patience": 2,
+      "max_epochs": 2
+    },
+    "w2_values_by_group": {
+      "50": {
+        "val_120k": [
+          0.355
+        ],
+        "val_72k": [
+          0.31
+        ]
+      },
+      "100": {
+        "val_120k": [
+          0.355
+        ],
+        "val_72k": [
+          0.31
+        ]
+      },
+      "250": {
+        "val_120k": [
+          0.425
+        ],
+        "val_72k": [
+          0.37
+        ]
+      }
+    }
+  },
+  "group": "ann_valratio_fine_5x5_smoke_mps",
+  "expected_runs": 6,
+  "runs": [
+    {
+      "name": "ann_valratio_fine_5x5_smoke_mps_T50_val_72k_w2-0.31_ds-42_ms-7",
+      "id": "3fem5gni",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/3fem5gni",
+      "device": "mps",
+      "T": 50,
+      "data_seed": 42,
+      "model_seed": 7,
+      "validation_design": "val_72k",
+      "w2": 0.31,
+      "data_fingerprints": {
+        "train": "279f5001f14008350982c4db5a5c7b79080c80cec821282d537381cd1a628dc0",
+        "val": "77f98677c8584a1ce3e0b4f53c3391485fafce8ac891a0dc77adc785fe7de94b",
+        "test": "d8a79ea55e63efb65a2ea25d450864129ca3fb4a73db9719fd110aee25c18bd9",
+        "stationary_val": "10cfc043df683cb211ecf268495b748a8e24d8ee794185c3dc44969850568ec6"
+      },
+      "status": "finished"
+    },
+    {
+      "name": "ann_valratio_fine_5x5_smoke_mps_T50_val_120k_w2-0.355_ds-42_ms-7",
+      "id": "oqn4rjfk",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/oqn4rjfk",
+      "device": "mps",
+      "T": 50,
+      "data_seed": 42,
+      "model_seed": 7,
+      "validation_design": "val_120k",
+      "w2": 0.355,
+      "data_fingerprints": {
+        "train": "279f5001f14008350982c4db5a5c7b79080c80cec821282d537381cd1a628dc0",
+        "val": "2d5e0b6bcecd1adb8b458c9c5011260d393c46e7c1f8efe78ad6e9ed48433846",
+        "test": "d8a79ea55e63efb65a2ea25d450864129ca3fb4a73db9719fd110aee25c18bd9",
+        "stationary_val": "10cfc043df683cb211ecf268495b748a8e24d8ee794185c3dc44969850568ec6"
+      },
+      "status": "finished"
+    },
+    {
+      "name": "ann_valratio_fine_5x5_smoke_mps_T100_val_72k_w2-0.31_ds-42_ms-7",
+      "id": "k9qfmvo6",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/k9qfmvo6",
+      "device": "mps",
+      "T": 100,
+      "data_seed": 42,
+      "model_seed": 7,
+      "validation_design": "val_72k",
+      "w2": 0.31,
+      "data_fingerprints": {
+        "train": "873e4574fcba3f2908b30dbf55534385d8d0909af7f68976b0fa1dc1bcd597ad",
+        "val": "083358db9d4efc0eb0745580a4fc661d4bdd860f59a78def28d189ad1dc91ae5",
+        "test": "2895aed8bf35198db176d4fd3eb875cc788f17598edb758c1c8be391b196bf48",
+        "stationary_val": "4ef2d910a01433356d9703be657d04a40704a6b3cdad17f78cee0c71fb0c209c"
+      },
+      "status": "finished"
+    },
+    {
+      "name": "ann_valratio_fine_5x5_smoke_mps_T100_val_120k_w2-0.355_ds-42_ms-7",
+      "id": "mrsj7qvr",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/mrsj7qvr",
+      "device": "mps",
+      "T": 100,
+      "data_seed": 42,
+      "model_seed": 7,
+      "validation_design": "val_120k",
+      "w2": 0.355,
+      "data_fingerprints": {
+        "train": "873e4574fcba3f2908b30dbf55534385d8d0909af7f68976b0fa1dc1bcd597ad",
+        "val": "cbcd46810003e6a6b385acab378d08ed8fca7b950be96bf28ef8634d72702dd4",
+        "test": "2895aed8bf35198db176d4fd3eb875cc788f17598edb758c1c8be391b196bf48",
+        "stationary_val": "4ef2d910a01433356d9703be657d04a40704a6b3cdad17f78cee0c71fb0c209c"
+      },
+      "status": "finished"
+    },
+    {
+      "name": "ann_valratio_fine_5x5_smoke_mps_T250_val_72k_w2-0.37_ds-42_ms-7",
+      "id": "g5oqiydm",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/g5oqiydm",
+      "device": "mps",
+      "T": 250,
+      "data_seed": 42,
+      "model_seed": 7,
+      "validation_design": "val_72k",
+      "w2": 0.37,
+      "data_fingerprints": {
+        "train": "22a8637bfd2a67f37262a69649f397e06788768ded0d8ce598963480a4316252",
+        "val": "6ea609ba5fe809e58e5196f5cd556c8f8e68c0e31e1943f280607287d489aad8",
+        "test": "0ba74cb600de5d931ca63376e1217f9e1af4142294a41427dc6ef9c63b3816b5",
+        "stationary_val": "405f2dc451e868a64ef18262c807978ba4dd9a469bb5edb16518ef4ab000e9ec"
+      },
+      "status": "finished"
+    },
+    {
+      "name": "ann_valratio_fine_5x5_smoke_mps_T250_val_120k_w2-0.425_ds-42_ms-7",
+      "id": "i2p1ltpu",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/i2p1ltpu",
+      "device": "mps",
+      "T": 250,
+      "data_seed": 42,
+      "model_seed": 7,
+      "validation_design": "val_120k",
+      "w2": 0.425,
+      "data_fingerprints": {
+        "train": "22a8637bfd2a67f37262a69649f397e06788768ded0d8ce598963480a4316252",
+        "val": "4fe7336d58633fdd8e0f43db71b3f1557446ef03a194e5b4122ca55eb30ef905",
+        "test": "0ba74cb600de5d931ca63376e1217f9e1af4142294a41427dc6ef9c63b3816b5",
+        "stationary_val": "405f2dc451e868a64ef18262c807978ba4dd9a469bb5edb16518ef4ab000e9ec"
+      },
+      "status": "finished"
+    }
+  ]
+}

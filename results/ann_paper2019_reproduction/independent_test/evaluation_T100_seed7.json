@@ -1,0 +1,141 @@
+{
+  "config": {
+    "model": "ANN",
+    "stage": "independent_test",
+    "T": 100,
+    "selected_w2": 0.4375,
+    "model_seed": 7,
+    "test_seed": 20261008,
+    "n_per_cell": 1000,
+    "test_only": true,
+    "training_performed": false,
+    "epochs": 200,
+    "test_fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa",
+    "checkpoint_sha256": "8c59bdce1931317e0c9fe8e901eb21fdc554f7da336a6039689552815de56cd9"
+  },
+  "result": {
+    "overall": {
+      "accuracy": 0.7349375,
+      "empirical_size": 0.076,
+      "empirical_power": 0.6719166666666667,
+      "loss": 0.2512770071029663,
+      "n": 16000
+    },
+    "by_parameter": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.967,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.941,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.94,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.939,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.777,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.699,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.645,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.671,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.48,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.368,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.334,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.302,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.117,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.08,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.057,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.05,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  "wandb_id": "ir5jasas",
+  "wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/ir5jasas"
+}

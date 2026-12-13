@@ -1,0 +1,20 @@
+{
+  "family": "ann_paper2019_reproduction_w2_calibration_t250_extension",
+  "stage": "extension_fine",
+  "T": 250,
+  "model_seed": 7,
+  "w1": 1.0,
+  "w2": 0.6125,
+  "epochs": 200,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 256,
+  "dropout": 0,
+  "weight_decay": 0,
+  "shuffle": true,
+  "device": "mps",
+  "validation": false,
+  "data_seed": 20191007,
+  "data_fingerprint": "0eed45981b8b6b84341d86f75244aad23eb541ec78c2c45dbdad66e617cc6758",
+  "n_train": 120000
+}

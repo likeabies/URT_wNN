@@ -1,0 +1,1136 @@
+[
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 50,
+    "model_seed": 7,
+    "w2": 0.6210690287110568,
+    "size": 0.07,
+    "power": 0.39841666666666664,
+    "power_rho_0.95": 0.192,
+    "power_rho_0.9": 0.33325,
+    "power_rho_0.8": 0.6699999999999999,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.814,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.66,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.6,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.606,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.481,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.326,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.277,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.249,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.3,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.176,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.153,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.139,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.12,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.064,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.049,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.047,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 50,
+    "model_seed": 17,
+    "w2": 0.5003173046413016,
+    "size": 0.0535,
+    "power": 0.33691666666666664,
+    "power_rho_0.95": 0.148,
+    "power_rho_0.9": 0.27175,
+    "power_rho_0.8": 0.591,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.774,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.599,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.492,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.499,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.406,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.272,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.211,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.198,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.247,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.142,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.108,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.095,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.107,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.047,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.032,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.028,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 50,
+    "model_seed": 27,
+    "w2": 0.5093613933236575,
+    "size": 0.047,
+    "power": 0.30875,
+    "power_rho_0.95": 0.134,
+    "power_rho_0.9": 0.243,
+    "power_rho_0.8": 0.54925,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.772,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.571,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.439,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.415,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.415,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.239,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.175,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.143,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.252,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.13,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.082,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.072,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.102,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.04,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.026,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.02,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 100,
+    "model_seed": 7,
+    "w2": 0.45265740600936144,
+    "size": 0.05275,
+    "power": 0.6506666666666666,
+    "power_rho_0.95": 0.31275000000000003,
+    "power_rho_0.9": 0.673,
+    "power_rho_0.8": 0.9662499999999999,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.982,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.97,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.953,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.96,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.778,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.677,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.617,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.62,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.439,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.304,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.275,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.233,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.087,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.049,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.04,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.035,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 100,
+    "model_seed": 17,
+    "w2": 0.45046175243393616,
+    "size": 0.075,
+    "power": 0.7173333333333334,
+    "power_rho_0.95": 0.39875,
+    "power_rho_0.9": 0.7695,
+    "power_rho_0.8": 0.98375,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.994,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.984,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.975,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.982,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.869,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.776,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.715,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.718,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.528,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.391,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.364,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.312,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.113,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.077,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.057,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.053,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 100,
+    "model_seed": 27,
+    "w2": 0.43933284716177756,
+    "size": 0.04825,
+    "power": 0.6438333333333334,
+    "power_rho_0.95": 0.30974999999999997,
+    "power_rho_0.9": 0.6617500000000001,
+    "power_rho_0.8": 0.96,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.975,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.959,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.952,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.954,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.762,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.653,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.602,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.63,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.382,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.325,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.29,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.242,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.078,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.047,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.037,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.031,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 250,
+    "model_seed": 7,
+    "w2": 1.2565736619259575,
+    "size": 0.182,
+    "power": 0.9963333333333333,
+    "power_rho_0.95": 0.989,
+    "power_rho_0.9": 1.0,
+    "power_rho_0.8": 1.0,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.995,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.987,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.983,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.991,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.187,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.208,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.168,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.165,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 250,
+    "model_seed": 17,
+    "w2": 0.4065462436969427,
+    "size": 0.06125,
+    "power": 0.9508333333333333,
+    "power_rho_0.95": 0.85525,
+    "power_rho_0.9": 0.99725,
+    "power_rho_0.8": 1.0,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.997,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.998,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.996,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.998,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.892,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.842,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.843,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.844,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.059,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.067,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.06,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.059,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  {
+    "model": "RNN",
+    "method": "validation_linear",
+    "T": 250,
+    "model_seed": 27,
+    "w2": 0.29320416236894686,
+    "size": 0.053,
+    "power": 0.9385,
+    "power_rho_0.95": 0.8205,
+    "power_rho_0.9": 0.995,
+    "power_rho_0.8": 1.0,
+    "by_cell": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 1.0,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.995,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.994,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.994,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.997,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.864,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.807,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.802,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.809,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.062,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.053,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.05,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.047,
+        "interpretation": "type_i_error"
+      }
+    ]
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "config": {
+    "model": "ANN",
+    "stage": "fixed200_validation_calibration_official_independent_test",
+    "T": 100,
+    "w2": 0.3,
+    "selected_w2": 0.3,
+    "model_seed": 27,
+    "epochs": 200,
+    "training_seed": 20191007,
+    "validation_seed": 20261013,
+    "test_seed": 20261008,
+    "n_per_cell": 1000,
+    "test_only": true,
+    "training_performed": false,
+    "calibration_performed": false,
+    "validation_search_performed": false,
+    "test_fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa",
+    "checkpoint_sha256": "a6bfe54d4950b5ba6bed89155cb8611f09e051d3032554737ea166baa8ea5995",
+    "checkpoint_source_run": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_coarse_T100_w2-0.3_ms-27_lr-0.001_bs-256"
+  },
+  "checkpoint": {
+    "T": 100,
+    "w2": 0.3,
+    "model_seed": 27,
+    "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_coarse_T100_w2-0.3_ms-27_lr-0.001_bs-256/epoch_200.pt",
+    "sha256": "a6bfe54d4950b5ba6bed89155cb8611f09e051d3032554737ea166baa8ea5995",
+    "source_run": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_coarse_T100_w2-0.3_ms-27_lr-0.001_bs-256",
+    "source_wandb_id": "aim524ec",
+    "epoch": 200,
+    "training_fingerprint": "c28a28df9c33582c4f41bf9e8053b8d21cc964012133198e077e0d7905f52c94",
+    "test_fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa"
+  },
+  "result": {
+    "overall": {
+      "accuracy": 0.6955625,
+      "empirical_size": 0.0575,
+      "empirical_power": 0.61325,
+      "loss": 0.20241188490390777,
+      "n": 16000
+    },
+    "by_parameter": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.958,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.915,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.908,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.9,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.727,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.619,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.567,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.551,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.393,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.3,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.273,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.248,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.087,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.062,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.048,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.033,
+        "interpretation": "type_i_error"
+      }
+    ]
+  },
+  "wandb_id": "bmr2v4g8",
+  "wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/bmr2v4g8"
+}

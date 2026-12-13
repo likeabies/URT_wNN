@@ -1,0 +1,183 @@
+{
+  "T": 100,
+  "model_seed": 27,
+  "calibration_method": "validation",
+  "regression_point_count": 3,
+  "regression_w2_values": [
+    0.24,
+    0.32,
+    0.4
+  ],
+  "regression_empirical_sizes": [
+    0.0439,
+    0.05965,
+    0.07668333333333334
+  ],
+  "b0": -0.005488888888888931,
+  "b1": 0.20489583333333347,
+  "regression_R2": 0.9994894600935005,
+  "w2_star": 0.27081511608202,
+  "train_type_i_error": 0.028716666666666668,
+  "validation_type_i_error": 0.05075,
+  "independent_test_type_i_error": 0.054,
+  "independent_test_size_by_beta": [
+    {
+      "rho": 1.0,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.08,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.053,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.045,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.038,
+      "interpretation": "type_i_error"
+    }
+  ],
+  "independent_test_power_by_rho": [
+    {
+      "rho": 0.95,
+      "mean_power": 0.2875
+    },
+    {
+      "rho": 0.9,
+      "mean_power": 0.60325
+    },
+    {
+      "rho": 0.8,
+      "mean_power": 0.91025
+    }
+  ],
+  "independent_test_power_by_rho_beta": [
+    {
+      "rho": 0.8,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.946,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.91,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.904,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.881,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.716,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.608,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.565,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.524,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.374,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.285,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.257,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.234,
+      "interpretation": "power"
+    }
+  ],
+  "mean_independent_test_power": 0.6003333333333334,
+  "checkpoint_path": "results/ann_paper2019_reproduction/seedwise_linear_calibration/training_runs/ann_paper2019_seedwise_linear_calibration_linear_validation_T100_w2-0.2708151161_ms-27_lr-0.001_bs-256/epoch_200.pt",
+  "checkpoint_sha256": "8a47079fc1a69dcc08901797994b9050b9202600b69eda32a983c57ab48a285f",
+  "training_result_path": "results/ann_paper2019_reproduction/seedwise_linear_calibration/training_runs/ann_paper2019_seedwise_linear_calibration_linear_validation_T100_w2-0.2708151161_ms-27_lr-0.001_bs-256",
+  "train_wandb_id": "bacy4apt",
+  "train_wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/bacy4apt",
+  "independent_test_wandb_id": "6sn4ss6e",
+  "independent_test_wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/6sn4ss6e",
+  "train_metrics": {
+    "accuracy": 0.784775,
+    "empirical_size": 0.028716666666666668,
+    "empirical_power": 0.5982666666666666,
+    "loss": 0.180055864238739,
+    "n": 120000
+  },
+  "validation_metrics": {
+    "accuracy": 0.94925,
+    "empirical_size": 0.05075,
+    "empirical_power": 0.0,
+    "loss": 0.17699477676550548,
+    "n": 60000
+  },
+  "independent_test_metrics": {
+    "accuracy": 0.68675,
+    "empirical_size": 0.054,
+    "empirical_power": 0.6003333333333334,
+    "loss": 0.19022318649291992,
+    "n": 16000
+  },
+  "status": "finished"
+}

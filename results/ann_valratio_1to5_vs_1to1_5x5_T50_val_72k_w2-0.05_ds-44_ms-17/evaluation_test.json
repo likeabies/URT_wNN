@@ -1,0 +1,515 @@
+{
+  "overall": {
+    "accuracy": 0.37525,
+    "empirical_size": 0.00325,
+    "empirical_power": 0.25095,
+    "loss": 0.09629259622097015,
+    "n": 72000
+  },
+  "by_parameter": [
+    {
+      "rho": 0.2,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.846,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.1,
+      "n": 1000,
+      "rejection_rate": 0.801,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.2,
+      "n": 1000,
+      "rejection_rate": 0.786,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.76,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.4,
+      "n": 1000,
+      "rejection_rate": 0.771,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.5,
+      "n": 1000,
+      "rejection_rate": 0.744,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.726,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.7,
+      "n": 1000,
+      "rejection_rate": 0.746,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.8,
+      "n": 1000,
+      "rejection_rate": 0.725,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.721,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.95,
+      "n": 1000,
+      "rejection_rate": 0.725,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.2,
+      "beta": 0.99,
+      "n": 1000,
+      "rejection_rate": 0.738,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.589,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.1,
+      "n": 1000,
+      "rejection_rate": 0.575,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.2,
+      "n": 1000,
+      "rejection_rate": 0.498,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.483,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.4,
+      "n": 1000,
+      "rejection_rate": 0.462,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.5,
+      "n": 1000,
+      "rejection_rate": 0.472,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.437,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.7,
+      "n": 1000,
+      "rejection_rate": 0.419,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.8,
+      "n": 1000,
+      "rejection_rate": 0.401,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.416,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.95,
+      "n": 1000,
+      "rejection_rate": 0.4,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.5,
+      "beta": 0.99,
+      "n": 1000,
+      "rejection_rate": 0.401,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.042,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.1,
+      "n": 1000,
+      "rejection_rate": 0.041,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.2,
+      "n": 1000,
+      "rejection_rate": 0.032,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.025,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.4,
+      "n": 1000,
+      "rejection_rate": 0.018,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.5,
+      "n": 1000,
+      "rejection_rate": 0.023,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.012,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.7,
+      "n": 1000,
+      "rejection_rate": 0.017,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.8,
+      "n": 1000,
+      "rejection_rate": 0.011,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.018,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.95,
+      "n": 1000,
+      "rejection_rate": 0.01,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.99,
+      "n": 1000,
+      "rejection_rate": 0.013,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.018,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.1,
+      "n": 1000,
+      "rejection_rate": 0.013,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.2,
+      "n": 1000,
+      "rejection_rate": 0.02,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.4,
+      "n": 1000,
+      "rejection_rate": 0.012,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.5,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.006,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.7,
+      "n": 1000,
+      "rejection_rate": 0.009,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.8,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.002,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.95,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.99,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.1,
+      "n": 1000,
+      "rejection_rate": 0.006,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.2,
+      "n": 1000,
+      "rejection_rate": 0.006,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.009,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.4,
+      "n": 1000,
+      "rejection_rate": 0.002,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.5,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.001,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.7,
+      "n": 1000,
+      "rejection_rate": 0.003,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.8,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.95,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.99,
+      "beta": 0.99,
+      "n": 1000,
+      "rejection_rate": 0.001,
+      "interpretation": "power"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.1,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.2,
+      "n": 1000,
+      "rejection_rate": 0.006,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.4,
+      "n": 1000,
+      "rejection_rate": 0.002,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.5,
+      "n": 1000,
+      "rejection_rate": 0.002,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.002,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.7,
+      "n": 1000,
+      "rejection_rate": 0.004,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.8,
+      "n": 1000,
+      "rejection_rate": 0.001,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.001,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.95,
+      "n": 1000,
+      "rejection_rate": 0.005,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.99,
+      "n": 1000,
+      "rejection_rate": 0.002,
+      "interpretation": "type_i_error"
+    }
+  ]
+}

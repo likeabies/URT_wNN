@@ -1,0 +1,127 @@
+{
+  "checkpoint_sha256": "902405f920dc0008e629bb30c58013265c25bc2d8403c9c53e946dc9d27bfefd",
+  "fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa",
+  "evaluation": {
+    "overall": {
+      "accuracy": 0.732625,
+      "empirical_size": 0.06025,
+      "empirical_power": 0.6635833333333333,
+      "loss": 0.2697353534698486,
+      "n": 16000
+    },
+    "by_parameter": [
+      {
+        "rho": 0.8,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.989,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.98,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.961,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.8,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.963,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.811,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.693,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.634,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.9,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.625,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.462,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.336,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.276,
+        "interpretation": "power"
+      },
+      {
+        "rho": 0.95,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.233,
+        "interpretation": "power"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.0,
+        "n": 1000,
+        "rejection_rate": 0.101,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.3,
+        "n": 1000,
+        "rejection_rate": 0.059,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.6,
+        "n": 1000,
+        "rejection_rate": 0.04,
+        "interpretation": "type_i_error"
+      },
+      {
+        "rho": 1.0,
+        "beta": 0.9,
+        "n": 1000,
+        "rejection_rate": 0.041,
+        "interpretation": "type_i_error"
+      }
+    ]
+  }
+}

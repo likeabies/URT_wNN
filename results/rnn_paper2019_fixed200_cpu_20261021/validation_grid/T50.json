@@ -1,0 +1,3195 @@
+{
+  "T": 50,
+  "cohort": "validation",
+  "broad": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55
+  ],
+  "fine": [
+    0.45,
+    0.4625,
+    0.475,
+    0.4875,
+    0.5
+  ],
+  "points": {
+    "0.2": {
+      "w2": 0.2,
+      "mean_size": 0.01656111111111111,
+      "sd_size": 0.004675269847628921,
+      "min_size": 0.013116666666666667,
+      "max_size": 0.021883333333333334,
+      "per_seed": [
+        {
+          "w2": 0.2,
+          "model_seed": 7,
+          "size": 0.014683333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed7_219b6c83fa87c53d",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0358,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0184,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0142,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0134,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0128,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0094,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0094,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.007,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.008,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0094,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0086,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.2,
+          "model_seed": 17,
+          "size": 0.013116666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed17_14dc7bbc92b6f88a",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0322,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0248,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0186,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0156,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.011,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.011,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0092,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0076,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0064,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0052,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0084,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0074,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.2,
+          "model_seed": 27,
+          "size": 0.021883333333333334,
+          "power": null,
+          "fit_key": "grid_T50_seed27_a4c00a873d64dea0",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0468,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0362,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0254,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0242,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0196,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0186,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0168,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.016,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0136,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0148,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0152,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0154,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.25": {
+      "w2": 0.25,
+      "mean_size": 0.004266666666666667,
+      "sd_size": 0.007289166237948236,
+      "min_size": 1.6666666666666667e-05,
+      "max_size": 0.012683333333333333,
+      "per_seed": [
+        {
+          "w2": 0.25,
+          "model_seed": 7,
+          "size": 0.0001,
+          "power": null,
+          "fit_key": "grid_T50_seed7_96ef0ba57587f5dc",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.25,
+          "model_seed": 17,
+          "size": 0.012683333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed17_d452a64bc7f1284c",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0324,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0286,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0172,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0152,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0108,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0084,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0072,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0066,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0054,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0062,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0072,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.007,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.25,
+          "model_seed": 27,
+          "size": 1.6666666666666667e-05,
+          "power": null,
+          "fit_key": "grid_T50_seed27_48cb5bf45a6dac9a",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0002,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.3": {
+      "w2": 0.3,
+      "mean_size": 0.02071111111111111,
+      "sd_size": 0.004921899287124087,
+      "min_size": 0.015216666666666667,
+      "max_size": 0.024716666666666668,
+      "per_seed": [
+        {
+          "w2": 0.3,
+          "model_seed": 7,
+          "size": 0.0222,
+          "power": null,
+          "fit_key": "grid_T50_seed7_2d5970d75774247f",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0504,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.041,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.03,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.025,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.019,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0192,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0162,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0142,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0112,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0122,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0134,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0146,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.3,
+          "model_seed": 17,
+          "size": 0.024716666666666668,
+          "power": null,
+          "fit_key": "grid_T50_seed17_42a507b1b81eba10",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0576,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0452,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0326,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0262,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0222,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0222,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0178,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0158,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.013,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0156,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.013,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0154,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.3,
+          "model_seed": 27,
+          "size": 0.015216666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed27_877424a77813a987",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0374,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0196,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0168,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.015,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0114,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0106,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0092,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0074,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.007,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0092,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0092,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.35": {
+      "w2": 0.35,
+      "mean_size": 0.03065,
+      "sd_size": 0.0019977070188927433,
+      "min_size": 0.028416666666666666,
+      "max_size": 0.032266666666666666,
+      "per_seed": [
+        {
+          "w2": 0.35,
+          "model_seed": 7,
+          "size": 0.031266666666666665,
+          "power": null,
+          "fit_key": "grid_T50_seed7_3916d86ea8f814f0",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0696,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.056,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.041,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0346,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0264,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0274,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0218,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0214,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0182,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0206,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.018,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0202,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.35,
+          "model_seed": 17,
+          "size": 0.028416666666666666,
+          "power": null,
+          "fit_key": "grid_T50_seed17_c80bd84ab8701734",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0648,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0546,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0352,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0306,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0234,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0226,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0204,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0192,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.016,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0176,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.017,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0196,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.35,
+          "model_seed": 27,
+          "size": 0.032266666666666666,
+          "power": null,
+          "fit_key": "grid_T50_seed27_515a25e76b370ce6",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0748,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.06,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0428,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0356,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0282,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0284,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0226,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0206,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0166,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0176,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0184,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0216,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.4": {
+      "w2": 0.4,
+      "mean_size": 0.029094444444444444,
+      "sd_size": 0.003497710891637769,
+      "min_size": 0.025066666666666668,
+      "max_size": 0.03136666666666667,
+      "per_seed": [
+        {
+          "w2": 0.4,
+          "model_seed": 7,
+          "size": 0.025066666666666668,
+          "power": null,
+          "fit_key": "grid_T50_seed7_98ae8aaf2f8b0420",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0618,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0466,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0354,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0266,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0208,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.02,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0182,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0144,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.011,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0148,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.015,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0162,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.4,
+          "model_seed": 17,
+          "size": 0.03136666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed17_df7fe5cf7f204241",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0658,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0558,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0398,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0348,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0282,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.026,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0248,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0202,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0192,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0222,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0202,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0194,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.4,
+          "model_seed": 27,
+          "size": 0.03085,
+          "power": null,
+          "fit_key": "grid_T50_seed27_a0dd4474f48fccef",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0654,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0558,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0408,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.034,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.027,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.028,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.021,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0206,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0176,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0206,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.019,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0204,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.45": {
+      "w2": 0.45,
+      "mean_size": 0.03495555555555555,
+      "sd_size": 0.0015977704373189457,
+      "min_size": 0.03328333333333333,
+      "max_size": 0.03646666666666667,
+      "per_seed": [
+        {
+          "w2": 0.45,
+          "model_seed": 7,
+          "size": 0.035116666666666664,
+          "power": null,
+          "fit_key": "grid_T50_seed7_98c8338c5d5f82a9",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0746,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0634,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0442,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.04,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.03,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0278,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0276,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0254,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.02,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0236,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0214,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0234,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.45,
+          "model_seed": 17,
+          "size": 0.03646666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed17_2818868e2e9774f2",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.078,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0646,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0474,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0388,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0308,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0296,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0276,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0202,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.024,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0224,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0244,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.45,
+          "model_seed": 27,
+          "size": 0.03328333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed27_9b822d8bb85d9606",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0728,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0574,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0416,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.038,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0292,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0248,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0228,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0182,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0222,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0202,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0224,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.5": {
+      "w2": 0.5,
+      "mean_size": 0.053455555555555555,
+      "sd_size": 0.013166300979450587,
+      "min_size": 0.03913333333333333,
+      "max_size": 0.06503333333333333,
+      "per_seed": [
+        {
+          "w2": 0.5,
+          "model_seed": 7,
+          "size": 0.03913333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed7_42075dfe59d5ef54",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.08,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0698,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0508,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.041,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0342,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0354,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.029,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0296,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.023,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0256,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.026,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0252,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.5,
+          "model_seed": 17,
+          "size": 0.0562,
+          "power": null,
+          "fit_key": "grid_T50_seed17_afd7673ed5c924d5",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.1116,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0958,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0736,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0614,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0508,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0456,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.045,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0404,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0398,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0378,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.034,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0386,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.5,
+          "model_seed": 27,
+          "size": 0.06503333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed27_87f6f61bc46d7ed9",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.1238,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.1068,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0812,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0694,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0594,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0586,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.052,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0478,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0456,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0476,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0448,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0434,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.55": {
+      "w2": 0.55,
+      "mean_size": 0.05043333333333333,
+      "sd_size": 0.009301926323796233,
+      "min_size": 0.04061666666666667,
+      "max_size": 0.059116666666666665,
+      "per_seed": [
+        {
+          "w2": 0.55,
+          "model_seed": 7,
+          "size": 0.04061666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed7_5caa711cb8b4ed0a",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0874,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0678,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0522,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0446,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0358,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0366,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0294,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0284,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0258,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0286,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0244,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0264,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.55,
+          "model_seed": 17,
+          "size": 0.059116666666666665,
+          "power": null,
+          "fit_key": "grid_T50_seed17_9088d91515f11007",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.114,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.1006,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0752,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0622,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0516,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0484,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0482,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0456,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0418,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0414,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.04,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0404,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.55,
+          "model_seed": 27,
+          "size": 0.05156666666666666,
+          "power": null,
+          "fit_key": "grid_T50_seed27_81b9f89a5e83ad41",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0964,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0846,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0642,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0552,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0476,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0434,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.041,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.039,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.035,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0384,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0358,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0382,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.4625": {
+      "w2": 0.4625,
+      "mean_size": 0.03584444444444444,
+      "sd_size": 0.006792731682004208,
+      "min_size": 0.028983333333333333,
+      "max_size": 0.04256666666666667,
+      "per_seed": [
+        {
+          "w2": 0.4625,
+          "model_seed": 7,
+          "size": 0.03598333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed7_b5899512ea770494",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0686,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0578,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0398,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0392,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0342,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0328,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.026,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0286,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.024,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.029,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0258,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.026,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.4625,
+          "model_seed": 17,
+          "size": 0.04256666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed17_3c220d62c4eb8fae",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.082,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0712,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0538,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0464,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0406,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.036,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.034,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0326,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0282,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0276,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0286,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.4625,
+          "model_seed": 27,
+          "size": 0.028983333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed27_aae411809e6c6dff",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0658,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.056,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.036,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0308,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0254,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0256,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.022,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0186,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.015,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0166,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0188,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0172,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.475": {
+      "w2": 0.475,
+      "mean_size": 0.03596666666666667,
+      "sd_size": 0.0060742855089668335,
+      "min_size": 0.03208333333333333,
+      "max_size": 0.04296666666666667,
+      "per_seed": [
+        {
+          "w2": 0.475,
+          "model_seed": 7,
+          "size": 0.04296666666666667,
+          "power": null,
+          "fit_key": "grid_T50_seed7_8b94babe0860fb93",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.084,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0724,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0574,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0452,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0392,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0372,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0342,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0266,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0312,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0272,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0312,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.475,
+          "model_seed": 17,
+          "size": 0.03208333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed17_e188ab5c420b6080",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0754,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.063,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0424,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.035,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0252,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0278,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0238,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0206,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0162,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0192,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0186,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0178,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.475,
+          "model_seed": 27,
+          "size": 0.03285,
+          "power": null,
+          "fit_key": "grid_T50_seed27_e6d35044ea2d437c",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0778,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0616,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0432,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0356,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0288,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0268,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0244,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0206,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0188,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0196,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0188,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0182,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    },
+    "0.4875": {
+      "w2": 0.4875,
+      "mean_size": 0.05566666666666666,
+      "sd_size": 0.011463020253551559,
+      "min_size": 0.042633333333333336,
+      "max_size": 0.06418333333333333,
+      "per_seed": [
+        {
+          "w2": 0.4875,
+          "model_seed": 7,
+          "size": 0.042633333333333336,
+          "power": null,
+          "fit_key": "grid_T50_seed7_257877da4908565f",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.0896,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0772,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0554,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0458,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0366,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.037,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.031,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.028,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.025,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0298,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0268,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0294,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.4875,
+          "model_seed": 17,
+          "size": 0.06418333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed17_a0101c504f255845",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.12,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.1008,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.075,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0646,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0556,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0586,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0544,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.052,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.047,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.049,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.0446,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0486,
+              "interpretation": "type_i_error"
+            }
+          ]
+        },
+        {
+          "w2": 0.4875,
+          "model_seed": 27,
+          "size": 0.06018333333333333,
+          "power": null,
+          "fit_key": "grid_T50_seed27_31c912cfeebc6244",
+          "beta_specific": [
+            {
+              "rho": 1.0,
+              "beta": 0.0,
+              "n": 5000,
+              "rejection_rate": 0.1132,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.1,
+              "n": 5000,
+              "rejection_rate": 0.0988,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.2,
+              "n": 5000,
+              "rejection_rate": 0.0744,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.3,
+              "n": 5000,
+              "rejection_rate": 0.0642,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.4,
+              "n": 5000,
+              "rejection_rate": 0.0532,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.5,
+              "n": 5000,
+              "rejection_rate": 0.0516,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.6,
+              "n": 5000,
+              "rejection_rate": 0.0524,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.7,
+              "n": 5000,
+              "rejection_rate": 0.0462,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.8,
+              "n": 5000,
+              "rejection_rate": 0.0422,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.9,
+              "n": 5000,
+              "rejection_rate": 0.0438,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.95,
+              "n": 5000,
+              "rejection_rate": 0.04,
+              "interpretation": "type_i_error"
+            },
+            {
+              "rho": 1.0,
+              "beta": 0.99,
+              "n": 5000,
+              "rejection_rate": 0.0422,
+              "interpretation": "type_i_error"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "bracket": [
+    0.45,
+    0.5
+  ]
+}

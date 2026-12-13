@@ -1,0 +1,1052 @@
+[
+  {
+    "stage": "fine",
+    "T": 50,
+    "w2": 0.375,
+    "n": 3,
+    "mean_type_i_error": 0.05000555555555555,
+    "sd_type_i_error": 0.0026188066267191527,
+    "mean_power": 0.49119999999999997,
+    "sd_power": 0.003711131902802713,
+    "label": "fine_grid_candidate",
+    "final": false,
+    "absolute_error": 5.555555555550318e-06,
+    "beta_type_i_error": [
+      {
+        "beta": 0.0,
+        "mean_type_i_error": 0.0948,
+        "sd_type_i_error": 0.006584831053261731
+      },
+      {
+        "beta": 0.1,
+        "mean_type_i_error": 0.07966666666666666,
+        "sd_type_i_error": 0.004801388688008221
+      },
+      {
+        "beta": 0.2,
+        "mean_type_i_error": 0.05973333333333333,
+        "sd_type_i_error": 0.003523256069793016
+      },
+      {
+        "beta": 0.3,
+        "mean_type_i_error": 0.056666666666666664,
+        "sd_type_i_error": 0.004085747585611885
+      },
+      {
+        "beta": 0.4,
+        "mean_type_i_error": 0.0484,
+        "sd_type_i_error": 0.0019697715603592234
+      },
+      {
+        "beta": 0.5,
+        "mean_type_i_error": 0.0392,
+        "sd_type_i_error": 0.001732050807568879
+      },
+      {
+        "beta": 0.6,
+        "mean_type_i_error": 0.034999999999999996,
+        "sd_type_i_error": 0.0036496575181789318
+      },
+      {
+        "beta": 0.7,
+        "mean_type_i_error": 0.0378,
+        "sd_type_i_error": 0.0019287301521985912
+      },
+      {
+        "beta": 0.8,
+        "mean_type_i_error": 0.039266666666666665,
+        "sd_type_i_error": 0.004129568177586285
+      },
+      {
+        "beta": 0.9,
+        "mean_type_i_error": 0.0378,
+        "sd_type_i_error": 0.0010000000000000009
+      },
+      {
+        "beta": 0.95,
+        "mean_type_i_error": 0.0354,
+        "sd_type_i_error": 0.0024248711305964272
+      },
+      {
+        "beta": 0.99,
+        "mean_type_i_error": 0.03633333333333333,
+        "sd_type_i_error": 0.0022300971578236984
+      }
+    ],
+    "per_seed": [
+      {
+        "model_seed": 7,
+        "type_i_error": 0.04745,
+        "power": 0.4886,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0872,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0766,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0558,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.052,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0462,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0372,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0326,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0386,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0364,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0368,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.0328,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0372,
+            "interpretation": "type_i_error"
+          }
+        ]
+      },
+      {
+        "model_seed": 17,
+        "type_i_error": 0.049883333333333335,
+        "power": 0.48955,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0984,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0772,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0608,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0584,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.05,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0402,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0332,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0356,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0374,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0378,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.0358,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0338,
+            "interpretation": "type_i_error"
+          }
+        ]
+      },
+      {
+        "model_seed": 27,
+        "type_i_error": 0.05268333333333333,
+        "power": 0.49545,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0988,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0852,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0626,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0596,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.049,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0402,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0392,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0392,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.044,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0388,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.0376,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.038,
+            "interpretation": "type_i_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "fine",
+    "T": 100,
+    "w2": 0.4375,
+    "n": 3,
+    "mean_type_i_error": 0.05141111111111111,
+    "sd_type_i_error": 0.006674252628433249,
+    "mean_power": 0.6525222222222222,
+    "sd_power": 0.016346901960423692,
+    "label": "fine_grid_candidate",
+    "final": false,
+    "absolute_error": 0.001411111111111106,
+    "beta_type_i_error": [
+      {
+        "beta": 0.0,
+        "mean_type_i_error": 0.07680000000000001,
+        "sd_type_i_error": 0.00969948452238571
+      },
+      {
+        "beta": 0.1,
+        "mean_type_i_error": 0.06306666666666666,
+        "sd_type_i_error": 0.005689756878227161
+      },
+      {
+        "beta": 0.2,
+        "mean_type_i_error": 0.061000000000000006,
+        "sd_type_i_error": 0.007332121111929346
+      },
+      {
+        "beta": 0.3,
+        "mean_type_i_error": 0.05126666666666667,
+        "sd_type_i_error": 0.007736493607140982
+      },
+      {
+        "beta": 0.4,
+        "mean_type_i_error": 0.05006666666666666,
+        "sd_type_i_error": 0.006616141876753652
+      },
+      {
+        "beta": 0.5,
+        "mean_type_i_error": 0.0472,
+        "sd_type_i_error": 0.004256759330758551
+      },
+      {
+        "beta": 0.6,
+        "mean_type_i_error": 0.048600000000000004,
+        "sd_type_i_error": 0.006446704584514478
+      },
+      {
+        "beta": 0.7,
+        "mean_type_i_error": 0.044,
+        "sd_type_i_error": 0.0051068581339214795
+      },
+      {
+        "beta": 0.8,
+        "mean_type_i_error": 0.04513333333333334,
+        "sd_type_i_error": 0.007505553499465133
+      },
+      {
+        "beta": 0.9,
+        "mean_type_i_error": 0.042666666666666665,
+        "sd_type_i_error": 0.006197849089267444
+      },
+      {
+        "beta": 0.95,
+        "mean_type_i_error": 0.0422,
+        "sd_type_i_error": 0.007158212067269313
+      },
+      {
+        "beta": 0.99,
+        "mean_type_i_error": 0.04493333333333333,
+        "sd_type_i_error": 0.007718376340483363
+      }
+    ],
+    "per_seed": [
+      {
+        "model_seed": 7,
+        "type_i_error": 0.04886666666666667,
+        "power": 0.64565,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0752,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0604,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0594,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0468,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0474,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.048,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0456,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0428,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0408,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0386,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.039,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0424,
+            "interpretation": "type_i_error"
+          }
+        ]
+      },
+      {
+        "model_seed": 17,
+        "type_i_error": 0.04638333333333333,
+        "power": 0.6407333333333334,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.068,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0592,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0546,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0468,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0452,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0426,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0442,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0396,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0408,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0396,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.0372,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0388,
+            "interpretation": "type_i_error"
+          }
+        ]
+      },
+      {
+        "model_seed": 27,
+        "type_i_error": 0.05898333333333333,
+        "power": 0.6711833333333334,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0872,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0696,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.069,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0602,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0576,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.051,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.056,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0496,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0538,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0498,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.0504,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0536,
+            "interpretation": "type_i_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "fine",
+    "T": 250,
+    "w2": 0.55,
+    "n": 3,
+    "mean_type_i_error": 0.04173888888888889,
+    "sd_type_i_error": 0.002044255728005055,
+    "mean_power": 0.8195444444444444,
+    "sd_power": 0.0033498065173534894,
+    "label": "fine_grid_candidate",
+    "final": false,
+    "absolute_error": 0.008261111111111115,
+    "beta_type_i_error": [
+      {
+        "beta": 0.0,
+        "mean_type_i_error": 0.04553333333333333,
+        "sd_type_i_error": 0.0027153882472555077
+      },
+      {
+        "beta": 0.1,
+        "mean_type_i_error": 0.04186666666666667,
+        "sd_type_i_error": 0.0028448784391135813
+      },
+      {
+        "beta": 0.2,
+        "mean_type_i_error": 0.04533333333333334,
+        "sd_type_i_error": 0.0025482019804821863
+      },
+      {
+        "beta": 0.3,
+        "mean_type_i_error": 0.039733333333333336,
+        "sd_type_i_error": 0.004401514890731752
+      },
+      {
+        "beta": 0.4,
+        "mean_type_i_error": 0.04373333333333333,
+        "sd_type_i_error": 0.002318045153428494
+      },
+      {
+        "beta": 0.5,
+        "mean_type_i_error": 0.0398,
+        "sd_type_i_error": 0.0010583005244258338
+      },
+      {
+        "beta": 0.6,
+        "mean_type_i_error": 0.0422,
+        "sd_type_i_error": 0.0010583005244258377
+      },
+      {
+        "beta": 0.7,
+        "mean_type_i_error": 0.041133333333333334,
+        "sd_type_i_error": 0.0027006172134038803
+      },
+      {
+        "beta": 0.8,
+        "mean_type_i_error": 0.0458,
+        "sd_type_i_error": 0.0029461839725312476
+      },
+      {
+        "beta": 0.9,
+        "mean_type_i_error": 0.03553333333333333,
+        "sd_type_i_error": 0.002484619353811227
+      },
+      {
+        "beta": 0.95,
+        "mean_type_i_error": 0.0392,
+        "sd_type_i_error": 0.004703190406521938
+      },
+      {
+        "beta": 0.99,
+        "mean_type_i_error": 0.041,
+        "sd_type_i_error": 0.0011999999999999997
+      }
+    ],
+    "per_seed": [
+      {
+        "model_seed": 7,
+        "type_i_error": 0.03941666666666667,
+        "power": 0.8168166666666666,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.043,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0386,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0424,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0354,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0416,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0386,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0434,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0384,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0432,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.034,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.0346,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0398,
+            "interpretation": "type_i_error"
+          }
+        ]
+      },
+      {
+        "model_seed": 17,
+        "type_i_error": 0.04326666666666667,
+        "power": 0.8232833333333334,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0452,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0438,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.0466,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0442,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0462,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0402,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0418,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0438,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.049,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0384,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.039,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.041,
+            "interpretation": "type_i_error"
+          }
+        ]
+      },
+      {
+        "model_seed": 27,
+        "type_i_error": 0.04253333333333333,
+        "power": 0.8185333333333333,
+        "beta_type_i_error": [
+          {
+            "rho": 1.0,
+            "beta": 0.0,
+            "n": 5000,
+            "rejection_rate": 0.0484,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.1,
+            "n": 5000,
+            "rejection_rate": 0.0432,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.2,
+            "n": 5000,
+            "rejection_rate": 0.047,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.3,
+            "n": 5000,
+            "rejection_rate": 0.0396,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.4,
+            "n": 5000,
+            "rejection_rate": 0.0434,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.5,
+            "n": 5000,
+            "rejection_rate": 0.0406,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.6,
+            "n": 5000,
+            "rejection_rate": 0.0414,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.7,
+            "n": 5000,
+            "rejection_rate": 0.0412,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.8,
+            "n": 5000,
+            "rejection_rate": 0.0452,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.9,
+            "n": 5000,
+            "rejection_rate": 0.0342,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.95,
+            "n": 5000,
+            "rejection_rate": 0.044,
+            "interpretation": "type_i_error"
+          },
+          {
+            "rho": 1.0,
+            "beta": 0.99,
+            "n": 5000,
+            "rejection_rate": 0.0422,
+            "interpretation": "type_i_error"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "status": "complete",
+  "official_comparison_test_seed": 20261008,
+  "additional_fresh_holdout_test_seed": 20261014,
+  "old_baseline": "results/ann_paper2019_reproduction/independent_test",
+  "official_evaluations": "results/ann_paper2019_reproduction/fixed200_validation_calibration/test_seed_20261008",
+  "official_evaluation_runs": [
+    {
+      "T": 50,
+      "seed": 7,
+      "w2": 0.345,
+      "id": "dyo51bjg",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/dyo51bjg",
+      "status": "finished",
+      "test_fingerprint": "d1513a67d48f6f689ceabe1f84c383b7e7518a235529f07c9cc5d119f36230e0"
+    },
+    {
+      "T": 50,
+      "seed": 17,
+      "w2": 0.345,
+      "id": "7l8kft5h",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/7l8kft5h",
+      "status": "finished",
+      "test_fingerprint": "d1513a67d48f6f689ceabe1f84c383b7e7518a235529f07c9cc5d119f36230e0"
+    },
+    {
+      "T": 50,
+      "seed": 27,
+      "w2": 0.345,
+      "id": "ph9yd6mr",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/ph9yd6mr",
+      "status": "finished",
+      "test_fingerprint": "d1513a67d48f6f689ceabe1f84c383b7e7518a235529f07c9cc5d119f36230e0"
+    },
+    {
+      "T": 100,
+      "seed": 7,
+      "w2": 0.3,
+      "id": "79bkn2sa",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/79bkn2sa",
+      "status": "finished",
+      "test_fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa"
+    },
+    {
+      "T": 100,
+      "seed": 17,
+      "w2": 0.3,
+      "id": "7llhs4sp",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/7llhs4sp",
+      "status": "finished",
+      "test_fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa"
+    },
+    {
+      "T": 100,
+      "seed": 27,
+      "w2": 0.3,
+      "id": "bmr2v4g8",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/bmr2v4g8",
+      "status": "finished",
+      "test_fingerprint": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa"
+    },
+    {
+      "T": 250,
+      "seed": 7,
+      "w2": 0.31,
+      "id": "efqeomk5",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/efqeomk5",
+      "status": "finished",
+      "test_fingerprint": "e95d95a0efc66894dcde26bd9d9cda1ca2cff288389605f189cf8ac78b1cd7ce"
+    },
+    {
+      "T": 250,
+      "seed": 17,
+      "w2": 0.31,
+      "id": "5x13fznh",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/5x13fznh",
+      "status": "finished",
+      "test_fingerprint": "e95d95a0efc66894dcde26bd9d9cda1ca2cff288389605f189cf8ac78b1cd7ce"
+    },
+    {
+      "T": 250,
+      "seed": 27,
+      "w2": 0.31,
+      "id": "5yzb3tir",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/5yzb3tir",
+      "status": "finished",
+      "test_fingerprint": "e95d95a0efc66894dcde26bd9d9cda1ca2cff288389605f189cf8ac78b1cd7ce"
+    }
+  ],
+  "fingerprints_match_all_T": true,
+  "primary_files": [
+    "training_vs_validation_comparison.csv",
+    "paper_comparison.csv",
+    "power_comparison.csv",
+    "new_test_rejection_rates_by_seed.csv",
+    "new_test_rejection_rates_mean.csv",
+    "final_summary.json",
+    "final_report.md"
+  ],
+  "supplementary_files": [
+    "training_vs_validation_comparison_testseed20261014.csv",
+    "paper_comparison_testseed20261014.csv",
+    "power_comparison_testseed20261014.csv",
+    "final_summary_testseed20261014.json",
+    "final_report_testseed20261014.md",
+    "additional_holdout_testseed20261014/"
+  ],
+  "training_performed": false,
+  "calibration_performed": false,
+  "validation_search_performed": false
+}

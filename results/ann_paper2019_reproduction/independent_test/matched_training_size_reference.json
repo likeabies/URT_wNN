@@ -1,0 +1,83 @@
+[
+  {
+    "T": 50,
+    "training_size_mean_all_12_betas": 0.05000555555555555,
+    "training_size_mean_final_4_betas": 0.05606666666666667,
+    "training_size_by_final_beta": [
+      {
+        "beta": 0.0,
+        "mean_type_i_error": 0.0948,
+        "sd_type_i_error": 0.006584831053261731
+      },
+      {
+        "beta": 0.3,
+        "mean_type_i_error": 0.056666666666666664,
+        "sd_type_i_error": 0.004085747585611885
+      },
+      {
+        "beta": 0.6,
+        "mean_type_i_error": 0.034999999999999996,
+        "sd_type_i_error": 0.0036496575181789318
+      },
+      {
+        "beta": 0.9,
+        "mean_type_i_error": 0.0378,
+        "sd_type_i_error": 0.0010000000000000009
+      }
+    ]
+  },
+  {
+    "T": 100,
+    "training_size_mean_all_12_betas": 0.05141111111111111,
+    "training_size_mean_final_4_betas": 0.05483333333333334,
+    "training_size_by_final_beta": [
+      {
+        "beta": 0.0,
+        "mean_type_i_error": 0.07680000000000001,
+        "sd_type_i_error": 0.00969948452238571
+      },
+      {
+        "beta": 0.3,
+        "mean_type_i_error": 0.05126666666666667,
+        "sd_type_i_error": 0.007736493607140982
+      },
+      {
+        "beta": 0.6,
+        "mean_type_i_error": 0.048600000000000004,
+        "sd_type_i_error": 0.006446704584514478
+      },
+      {
+        "beta": 0.9,
+        "mean_type_i_error": 0.042666666666666665,
+        "sd_type_i_error": 0.006197849089267444
+      }
+    ]
+  },
+  {
+    "T": 250,
+    "training_size_mean_all_12_betas": 0.05007222222222222,
+    "training_size_mean_final_4_betas": 0.049183333333333336,
+    "training_size_by_final_beta": [
+      {
+        "beta": 0.0,
+        "mean_type_i_error": 0.053066666666666665,
+        "sd_type_i_error": 0.006204299584427991
+      },
+      {
+        "beta": 0.3,
+        "mean_type_i_error": 0.0448,
+        "sd_type_i_error": 0.0033045423283716594
+      },
+      {
+        "beta": 0.6,
+        "mean_type_i_error": 0.054533333333333336,
+        "sd_type_i_error": 0.005558177159225255
+      },
+      {
+        "beta": 0.9,
+        "mean_type_i_error": 0.044333333333333336,
+        "sd_type_i_error": 0.0014468356276140463
+      }
+    ]
+  }
+]

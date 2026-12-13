@@ -1,0 +1,91 @@
+{
+  "source_url": "https://ww2.amstat.org/meetings/proceedings/2019/data/assets/pdf/1199554.pdf",
+  "source_tables": "4a, 4b, 5, 6 (printed pages 1546-1548)",
+  "source_checked_date": "2026-10-13",
+  "published_values_verified": 48,
+  "corrections_to_user_published_values": [],
+  "paper_internal_inconsistencies": [
+    "Table 1 prints 11 beta values without zero; Table 3 includes beta=0 and stated 60000+60000 training totals imply 12 beta values. Existing 12-beta grid retained.",
+    "Table 2 prints T250 training Type I error 0.47; inconsistent with nearby discussion and Table 3 near 0.05. No silent numeric correction or use for tuning.",
+    "Printed WCE and unit-root indicator assign w1 to unit root, w2 to stationary. Figure 2 shows size decreasing as w2 increases, unlike the retained literal implementation. Published weights 2.44,1.99,1.94 are references only."
+  ],
+  "matched": [
+    "DGP with alpha=0 and Y0=0, iid Gaussian innovations",
+    "per-series mean centering then maximum absolute centered value scaling",
+    "one ReLU hidden layer, 20/50/50 hidden nodes, two output classes",
+    "literal WCE class weights and sample-mean denominator",
+    "training rho grid and 120000 series per T (beta=0 supported by Table 3 and totals)",
+    "final 16 test cells per T, 1000 fresh series per cell"
+  ],
+  "label_convention": {
+    "class_0": "unit root",
+    "class_1": "stationary",
+    "reject_H0": "predicted class 1",
+    "decision": "existing softmax(logits).argmax, mathematically same ordering as logits.argmax"
+  },
+  "implementation_choices": {
+    "epochs": 200,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 256,
+    "dropout": 0,
+    "weight_decay": 0,
+    "validation": false,
+    "early_stopping": false,
+    "model_seeds": [
+      7,
+      17,
+      27
+    ],
+    "test_seed": 20261008,
+    "innovation": "N(0,1), with iid e0",
+    "note": "These precise optimization, initialization, RNG and stopping settings are not specified in the paper."
+  },
+  "methodological_differences": [
+    "Observed training-grid calibration rather than the paper polynomial fit; weights fixed before testing.",
+    "Reuse calibrated 200-epoch checkpoints per user protocol; paper describes training final ANNs after estimating weights.",
+    "Report mean and sample SD of 3 fixed model seeds sharing a test sample; original table does not report this seed ensemble."
+  ],
+  "known_w2_discrepancy": {
+    "paper_reference": {
+      "50": 2.44,
+      "100": 1.99,
+      "250": 1.94
+    },
+    "our_fixed": {
+      "50": 0.375,
+      "100": 0.4375,
+      "250": 0.6375
+    },
+    "note": "Printed formula/class definitions retained; published w2 and Figure 2 direction are inconsistent with our observed size response. No reciprocal substitution."
+  },
+  "selected_training": [
+    {
+      "T": 50,
+      "w2": 0.375,
+      "mean_size": 0.05000555555555555,
+      "sd_size": 0.0026188066267191527
+    },
+    {
+      "T": 100,
+      "w2": 0.4375,
+      "mean_size": 0.05141111111111111,
+      "sd_size": 0.006674252628433249
+    },
+    {
+      "T": 250,
+      "w2": 0.6375,
+      "mean_size": 0.05007222222222222,
+      "sd_size": 0.004575366813872027
+    }
+  ],
+  "training_performed": false,
+  "test_based_selection": false,
+  "excluded": [
+    "ADF including GtS",
+    "LSTM",
+    "GRU",
+    "polynomial calibration",
+    "threshold tuning"
+  ]
+}

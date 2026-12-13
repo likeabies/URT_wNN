@@ -1,0 +1,14 @@
+{
+  "candidate": "O01_ASC_w020_bs256",
+  "status": "interrupted",
+  "started_at": 1793594282.486658,
+  "completed_epochs": 0,
+  "pid": 15244,
+  "phase": "training",
+  "epoch": 1,
+  "batch": 1,
+  "T": 50,
+  "updated_at": 1793594287.2239392,
+  "device": "mps:0",
+  "reason": "TypeError: Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead."
+}

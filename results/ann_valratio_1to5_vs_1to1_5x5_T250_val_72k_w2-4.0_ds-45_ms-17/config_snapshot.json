@@ -1,0 +1,81 @@
+{
+  "seed": 17,
+  "output": {
+    "root_dir": "results"
+  },
+  "data": {
+    "seq_len": 250,
+    "rhos": [
+      1,
+      0.99,
+      0.95,
+      0.9,
+      0.5,
+      0.2
+    ],
+    "betas": [
+      0.99,
+      0.95,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1,
+      0
+    ],
+    "train": {
+      "n_unit_root": 5000,
+      "n_stationary": 1000,
+      "seed": 1156942222
+    },
+    "val": {
+      "n_unit_root": 1000,
+      "n_stationary": 1000,
+      "seed": 4239448420
+    },
+    "test": {
+      "n_unit_root": 1000,
+      "n_stationary": 1000,
+      "seed": 3480205842
+    }
+  },
+  "model": {
+    "hidden_size": 50,
+    "dropout": 0
+  },
+  "loss": {
+    "w1": 1.0,
+    "w2": 4.0
+  },
+  "training": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 256,
+    "max_epochs": 100,
+    "early_stopping_patience": 10,
+    "weight_decay": 0.0,
+    "shuffle": true
+  },
+  "T": 250,
+  "data_seed": 45,
+  "model_seed": 17,
+  "validation_design": "val_72k",
+  "w2": 4.0,
+  "sweep_group": "ann_valratio_1to5_vs_1to1_5x5",
+  "data_fingerprints": {
+    "train": "69fd41b7ecf857db2787547a083ea700da1e3f50e19b31730a4cc26148908be8",
+    "val": "f6fa92883473c47335b6d7d5c583836913b35ef270fa0ab2a00c23d270fcab7d",
+    "test": "3c226243dcd8c48bce84370bfe1c10f5c75420f7783a48b20e4a9e44bf0cbd2b",
+    "stationary_val": "b5066a3fa26b482c1b9e212c6e6faad71e84ef07d36995cf9823fda02e0c6ec6"
+  },
+  "validation_extension": null,
+  "sample_counts": {
+    "train": 120000,
+    "val": 72000,
+    "test": 72000
+  }
+}

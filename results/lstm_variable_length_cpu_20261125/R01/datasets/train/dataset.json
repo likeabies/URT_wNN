@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "split": "train",
+  "seed": 20191007,
+  "n": 600000,
+  "unit_root": 300000,
+  "stationary": 300000,
+  "fingerprint": "10e7de10dc944a907ced1d997b8501a5a152b16b24f57486cb16c4298750c08b",
+  "format": "flat_valid_values_and_offsets",
+  "length_min": 50,
+  "length_max": 500,
+  "length_mean": 275.0,
+  "by_T": {
+    "50": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "100": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "150": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "200": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "250": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "300": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "350": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "400": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "450": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    },
+    "500": {
+      "n": 60000,
+      "unit_root": 30000,
+      "stationary": 30000
+    }
+  },
+  "derived_seeds": {
+    "50": 2191355032,
+    "100": 3152639672,
+    "150": 230637283,
+    "200": 3423783785,
+    "250": 2928367625,
+    "300": 1041958348,
+    "350": 2032609216,
+    "400": 2339620337,
+    "450": 1870117946,
+    "500": 340713609
+  },
+  "generation_chunk": 2048,
+  "rng": "SeedSequence([split_seed,T]) for grid; independent length/noise child streams for random T"
+}

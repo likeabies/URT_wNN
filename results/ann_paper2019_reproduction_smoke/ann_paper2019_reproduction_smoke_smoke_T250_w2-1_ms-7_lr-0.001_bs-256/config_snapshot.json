@@ -1,0 +1,20 @@
+{
+  "family": "ann_paper2019_reproduction_smoke",
+  "stage": "smoke",
+  "T": 250,
+  "model_seed": 7,
+  "w1": 1.0,
+  "w2": 1.0,
+  "epochs": 2,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 256,
+  "dropout": 0,
+  "weight_decay": 0,
+  "shuffle": true,
+  "device": "mps",
+  "validation": false,
+  "data_seed": 20191007,
+  "data_fingerprint": "62b0c8e3075aca576d3107f4b2073e31857e68e86df2b64760a790cc801d1908",
+  "n_train": 240
+}

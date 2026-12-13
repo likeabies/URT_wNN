@@ -1,0 +1,174 @@
+{
+  "status": "done",
+  "attempts": [
+    {
+      "id": "R01",
+      "state": "launched",
+      "reserved_at": 1795585824.093961,
+      "launcher_pid": 75685,
+      "manifest": {
+        "status": "complete",
+        "protocol": {
+          "data_seed": 20191007,
+          "model_seed": 7,
+          "min_length": 50,
+          "max_length": 500,
+          "rhos": [
+            1.0,
+            0.99,
+            0.95,
+            0.9,
+            0.5,
+            0.2
+          ],
+          "betas": [
+            0.99,
+            0.95,
+            0.9,
+            0.8,
+            0.7,
+            0.6,
+            0.5,
+            0.4,
+            0.3,
+            0.2,
+            0.1,
+            0.0
+          ],
+          "train_counts": [
+            2500,
+            500
+          ],
+          "epochs": 200,
+          "batch_size": 256,
+          "lr": 0.001,
+          "w1": 1.0,
+          "generation_chunk": 2048,
+          "device": "cpu",
+          "batching": "exact_length",
+          "classification": "output[batch_index, lengths - 1]",
+          "length_grid": [
+            50,
+            100,
+            150,
+            200,
+            250,
+            300,
+            350,
+            400,
+            450,
+            500
+          ],
+          "optimizer_implementation": "torch.optim.Adam",
+          "experiment": "lstm_variable_length_cpu_pytorch_20261125",
+          "w2": 0.2,
+          "max_norm": 9553.912684754807,
+          "cpu_threads": 4,
+          "cpu_interop_threads": 8
+        },
+        "device": "cpu",
+        "completed_epoch": 200,
+        "pid": 75685,
+        "source_hashes": {
+          "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/run_lstm_cpu_random.py": "dd4aa980bbe4e6963b6a53818b40fc01747eb0fc1df49642ef32a3defa7205d7",
+          "src/variable_length_lstm.py": "757a35dea6e0c0fdc7e8b884da93caba5bf219ffc680f0de8cf0aa1347ae2ccc",
+          "src/grid50_gradient_clipping.py": "dee7004bbff7bd37727b9610fbba12d88e4781e9b8d5b6891bf774e0ac4c7eb9",
+          "src/train.py": "a65278ad860e4917c77f9d2cc0e5db0110595346120c776d261fb4f8d5ce29a6",
+          "src/model.py": "6fdb23288281e791f63259e1ba76443e7839d8aea225311364294f92f1971cbe",
+          "src/data.py": "3b2e08dbe0193f9b9a5ee8e93c113629f12d487c918238099f955125d6e79796"
+        },
+        "training_data": {
+          "status": "complete",
+          "split": "train",
+          "seed": 20191007,
+          "n": 600000,
+          "unit_root": 300000,
+          "stationary": 300000,
+          "fingerprint": "10e7de10dc944a907ced1d997b8501a5a152b16b24f57486cb16c4298750c08b",
+          "format": "flat_valid_values_and_offsets",
+          "length_min": 50,
+          "length_max": 500,
+          "length_mean": 275.0,
+          "by_T": {
+            "50": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "100": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "150": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "200": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "250": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "300": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "350": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "400": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "450": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            },
+            "500": {
+              "n": 60000,
+              "unit_root": 30000,
+              "stationary": 30000
+            }
+          },
+          "derived_seeds": {
+            "50": 2191355032,
+            "100": 3152639672,
+            "150": 230637283,
+            "200": 3423783785,
+            "250": 2928367625,
+            "300": 1041958348,
+            "350": 2032609216,
+            "400": 2339620337,
+            "450": 1870117946,
+            "500": 340713609
+          },
+          "generation_chunk": 2048,
+          "rng": "SeedSequence([split_seed,T]) for grid; independent length/noise child streams for random T"
+        },
+        "wandb_url": null,
+        "wandb_id": "dtdn8xa6",
+        "last_epoch_seconds": 215.9028895413503,
+        "checkpoint": "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_pytorch_20261125/R01/epoch_200.pt",
+        "checkpoint_sha256": "3c67d78f2e1bb9e199364cd9d7ba40e8ce425f2af69e848af4997dcd226ff52b"
+      },
+      "failure": {},
+      "exit": {
+        "pid": 75685,
+        "exit_code": 0,
+        "ended_at": 1795629153.895118
+      }
+    }
+  ],
+  "finished_at": 1795630826.184375
+}

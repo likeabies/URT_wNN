@@ -1,0 +1,130 @@
+{
+  "rows": [
+    {
+      "model": "ANN",
+      "method": "training_grid",
+      "T": 50,
+      "w2_by_seed": "[0.375, 0.375, 0.375]",
+      "size_mean": 0.06175,
+      "size_sd": 0.0019525624189766653,
+      "power_mean": 0.35083333333333333,
+      "power_sd": 0.012923922693121372,
+      "power_rho_0.95": 0.16541666666666668,
+      "power_rho_0.9": 0.29591666666666666,
+      "power_rho_0.8": 0.5911666666666666
+    },
+    {
+      "model": "ANN",
+      "method": "training_grid",
+      "T": 100,
+      "w2_by_seed": "[0.4375, 0.4375, 0.4375]",
+      "size_mean": 0.08016666666666666,
+      "size_sd": 0.007875330680887839,
+      "power_mean": 0.6825277777777777,
+      "power_sd": 0.018378983569203113,
+      "power_rho_0.95": 0.3839166666666667,
+      "power_rho_0.9": 0.7120833333333333,
+      "power_rho_0.8": 0.9515833333333333
+    },
+    {
+      "model": "ANN",
+      "method": "training_grid",
+      "T": 250,
+      "w2_by_seed": "[0.6375, 0.6375, 0.6375]",
+      "size_mean": 0.08208333333333334,
+      "size_sd": 0.00292973263854116,
+      "power_mean": 0.9358611111111111,
+      "power_sd": 0.003502314049839531,
+      "power_rho_0.95": 0.8240833333333333,
+      "power_rho_0.9": 0.9839166666666667,
+      "power_rho_0.8": 0.9995833333333334
+    },
+    {
+      "model": "ANN",
+      "method": "validation_grid",
+      "T": 50,
+      "w2_by_seed": "[0.345, 0.345, 0.345]",
+      "size_mean": 0.05433333333333333,
+      "size_sd": 0.001701714821388513,
+      "power_mean": 0.32175,
+      "power_sd": 0.008022537697705822,
+      "power_rho_0.95": 0.14583333333333331,
+      "power_rho_0.9": 0.26758333333333334,
+      "power_rho_0.8": 0.5518333333333333
+    },
+    {
+      "model": "ANN",
+      "method": "validation_grid",
+      "T": 100,
+      "w2_by_seed": "[0.3, 0.3, 0.3]",
+      "size_mean": 0.05308333333333333,
+      "size_sd": 0.004064582799419063,
+      "power_mean": 0.5906666666666667,
+      "power_sd": 0.019639635377923296,
+      "power_rho_0.95": 0.28075,
+      "power_rho_0.9": 0.58475,
+      "power_rho_0.8": 0.9065
+    },
+    {
+      "model": "ANN",
+      "method": "validation_grid",
+      "T": 250,
+      "w2_by_seed": "[0.31, 0.31, 0.31]",
+      "size_mean": 0.050916666666666666,
+      "size_sd": 0.005444798741306542,
+      "power_mean": 0.8823055555555556,
+      "power_sd": 0.0031736035132416233,
+      "power_rho_0.95": 0.6924166666666667,
+      "power_rho_0.9": 0.9574166666666666,
+      "power_rho_0.8": 0.9970833333333333
+    },
+    {
+      "model": "LSTM",
+      "method": "training_grid",
+      "T": 50,
+      "w2_by_seed": "[0.55625, 0.55625, 0.55625]",
+      "size_mean": 0.06808333333333333,
+      "size_sd": 0.008032486124067276,
+      "power_mean": 0.3675555555555556,
+      "power_sd": 0.02660413675713971,
+      "power_rho_0.95": 0.17641666666666667,
+      "power_rho_0.9": 0.3099166666666667,
+      "power_rho_0.8": 0.6163333333333334
+    },
+    {
+      "model": "LSTM",
+      "method": "training_grid",
+      "T": 100,
+      "w2_by_seed": "[0.425, 0.425, 0.425]",
+      "size_mean": 0.06116666666666667,
+      "size_sd": 0.013194064322009856,
+      "power_mean": 0.6611944444444444,
+      "power_sd": 0.04851906364550989,
+      "power_rho_0.95": 0.331,
+      "power_rho_0.9": 0.6923333333333334,
+      "power_rho_0.8": 0.96025
+    },
+    {
+      "model": "LSTM",
+      "method": "training_grid",
+      "T": 250,
+      "w2_by_seed": "[0.74375, 0.74375, 0.74375]",
+      "size_mean": 0.057916666666666665,
+      "size_sd": 0.003625718319634515,
+      "power_mean": 0.95075,
+      "power_sd": 0.006207074816512053,
+      "power_rho_0.95": 0.8544166666666666,
+      "power_rho_0.9": 0.998,
+      "power_rho_0.8": 0.9998333333333334
+    }
+  ],
+  "local_source_hashes": {
+    "results/ann_paper2019_reproduction/independent_test/rejection_rates_by_seed.csv": "a7f1dc7d46a5e145f96013bbb65c0fdc8558df1152d64862fca5fdf80ba9b8b2",
+    "results/ann_paper2019_reproduction/fixed200_validation_calibration/new_test_rejection_rates_by_seed.csv": "4911d9cefc70a93f4227322de7a4227a0d5c52a79d1155a7be489922fba4b020"
+  },
+  "official_test_seed": 20261008,
+  "limitations": [
+    "LSTM held-out validation-based \ubc0f seedwise-linear \uc644\ub8cc \uacb0\uacfc\ub294 \ub85c\uceec/W&B \uac80\uc0c9\uc5d0\uc11c \ud655\uc778\ub418\uc9c0 \uc54a\uc544 \ud574\ub2f9 \ube44\uad50\uc5d0\uc11c \uc81c\uc678\ud588\ub2e4. LSTM \uc7ac\ud559\uc2b5\uc740 \uc218\ud589\ud558\uc9c0 \uc54a\uc558\ub2e4.",
+    "ANN/RNN/LSTM training-grid\uc640 validation-grid\ub294 \ubcc4\ub3c4 \ud589\uc73c\ub85c \ube44\uad50\ud55c\ub2e4. Linear \ubc29\uc2dd\uc758 RNN \uacb0\uacfc\ub294 \ubcc4\ub3c4\ub85c \ud45c\uc2dc\ud55c\ub2e4."
+  ]
+}

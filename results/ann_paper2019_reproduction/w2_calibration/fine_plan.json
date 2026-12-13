@@ -1,0 +1,50 @@
+{
+  "50": {
+    "interval": [
+      0.35,
+      0.4
+    ],
+    "w2_values": [
+      0.35,
+      0.3625,
+      0.375,
+      0.3875,
+      0.4
+    ],
+    "bracketed": true,
+    "reason": "Observed mean Type I error brackets target",
+    "closest_coarse_w2": 0.4
+  },
+  "100": {
+    "interval": [
+      0.4,
+      0.45
+    ],
+    "w2_values": [
+      0.4,
+      0.4125,
+      0.425,
+      0.4375,
+      0.45
+    ],
+    "bracketed": true,
+    "reason": "Observed mean Type I error brackets target",
+    "closest_coarse_w2": 0.45
+  },
+  "250": {
+    "interval": [
+      0.5,
+      0.55
+    ],
+    "w2_values": [
+      0.5,
+      0.5125,
+      0.525,
+      0.5375,
+      0.55
+    ],
+    "bracketed": false,
+    "reason": "No observed crossing; closest-point adjacent interval only, no extrapolation",
+    "closest_coarse_w2": 0.55
+  }
+}

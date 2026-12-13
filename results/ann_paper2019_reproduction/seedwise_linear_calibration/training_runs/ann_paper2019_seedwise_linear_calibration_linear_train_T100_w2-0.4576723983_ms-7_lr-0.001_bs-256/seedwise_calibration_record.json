@@ -1,0 +1,193 @@
+{
+  "T": 100,
+  "model_seed": 7,
+  "calibration_method": "train",
+  "regression_point_count": 8,
+  "regression_w2_values": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55
+  ],
+  "regression_empirical_sizes": [
+    0.011216666666666666,
+    0.017133333333333334,
+    0.02581666666666667,
+    0.033183333333333336,
+    0.040766666666666666,
+    0.04736666666666667,
+    0.056183333333333335,
+    0.06591666666666667
+  ],
+  "b0": -0.020872023809523833,
+  "b1": 0.15485317460317463,
+  "regression_R2": 0.9973197531322429,
+  "w2_star": 0.4576723983291906,
+  "train_type_i_error": 0.04955,
+  "validation_type_i_error": 0.07298333333333333,
+  "independent_test_type_i_error": 0.07475,
+  "independent_test_size_by_beta": [
+    {
+      "rho": 1.0,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.114,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.078,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.054,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.053,
+      "interpretation": "type_i_error"
+    }
+  ],
+  "independent_test_power_by_rho": [
+    {
+      "rho": 0.95,
+      "mean_power": 0.371
+    },
+    {
+      "rho": 0.9,
+      "mean_power": 0.70575
+    },
+    {
+      "rho": 0.8,
+      "mean_power": 0.9504999999999999
+    }
+  ],
+  "independent_test_power_by_rho_beta": [
+    {
+      "rho": 0.8,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.969,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.943,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.939,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.951,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.796,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.698,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.671,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.658,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.475,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.379,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.329,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.301,
+      "interpretation": "power"
+    }
+  ],
+  "mean_independent_test_power": 0.67575,
+  "checkpoint_path": "results/ann_paper2019_reproduction/seedwise_linear_calibration/training_runs/ann_paper2019_seedwise_linear_calibration_linear_train_T100_w2-0.4576723983_ms-7_lr-0.001_bs-256/epoch_200.pt",
+  "checkpoint_sha256": "41e3e6dfabfde4cebeba6530aaad330610cd32ade6d4e2c4fa8095454cc38333",
+  "training_result_path": "results/ann_paper2019_reproduction/seedwise_linear_calibration/training_runs/ann_paper2019_seedwise_linear_calibration_linear_train_T100_w2-0.4576723983_ms-7_lr-0.001_bs-256",
+  "train_wandb_id": "6ujm8znm",
+  "train_wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/6ujm8znm",
+  "independent_test_wandb_id": "ec0u3ddq",
+  "independent_test_wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/ec0u3ddq",
+  "train_metrics": {
+    "accuracy": 0.7990583333333333,
+    "empirical_size": 0.04955,
+    "empirical_power": 0.6476666666666666,
+    "loss": 0.24902521629333496,
+    "n": 120000
+  },
+  "validation_metrics": {
+    "accuracy": 0.9270166666666667,
+    "empirical_size": 0.07298333333333333,
+    "empirical_power": 0.0,
+    "loss": 0.22068228338559467,
+    "n": 60000
+  },
+  "independent_test_metrics": {
+    "accuracy": 0.738125,
+    "empirical_size": 0.07475,
+    "empirical_power": 0.67575,
+    "loss": 0.2575890874862671,
+    "n": 16000
+  },
+  "status": "finished"
+}

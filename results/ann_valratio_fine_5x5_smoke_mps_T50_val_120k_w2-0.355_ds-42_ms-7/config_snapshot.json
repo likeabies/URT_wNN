@@ -1,0 +1,84 @@
+{
+  "seed": 7,
+  "output": {
+    "root_dir": "results"
+  },
+  "data": {
+    "seq_len": 50,
+    "rhos": [
+      1,
+      0.99,
+      0.95,
+      0.9,
+      0.5,
+      0.2
+    ],
+    "betas": [
+      0.99,
+      0.95,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1,
+      0
+    ],
+    "train": {
+      "n_unit_root": 10,
+      "n_stationary": 2,
+      "seed": 4114580699
+    },
+    "val": {
+      "n_unit_root": 2,
+      "n_stationary": 2,
+      "seed": 2560181087
+    },
+    "test": {
+      "n_unit_root": 2,
+      "n_stationary": 2,
+      "seed": 3170429895
+    }
+  },
+  "model": {
+    "hidden_size": 20,
+    "dropout": 0
+  },
+  "loss": {
+    "w1": 1.0,
+    "w2": 0.355
+  },
+  "training": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 256,
+    "max_epochs": 2,
+    "early_stopping_patience": 2,
+    "weight_decay": 0.0,
+    "shuffle": true
+  },
+  "T": 50,
+  "data_seed": 42,
+  "model_seed": 7,
+  "validation_design": "val_120k",
+  "w2": 0.355,
+  "sweep_group": "ann_valratio_fine_5x5_smoke_mps",
+  "data_fingerprints": {
+    "train": "279f5001f14008350982c4db5a5c7b79080c80cec821282d537381cd1a628dc0",
+    "val": "2d5e0b6bcecd1adb8b458c9c5011260d393c46e7c1f8efe78ad6e9ed48433846",
+    "test": "d8a79ea55e63efb65a2ea25d450864129ca3fb4a73db9719fd110aee25c18bd9",
+    "stationary_val": "10cfc043df683cb211ecf268495b748a8e24d8ee794185c3dc44969850568ec6"
+  },
+  "validation_extension": {
+    "n_unit_root": 8,
+    "seed": 2527880931
+  },
+  "sample_counts": {
+    "train": 240,
+    "val": 240,
+    "test": 144
+  }
+}

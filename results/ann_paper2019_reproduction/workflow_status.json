@@ -1,0 +1,22 @@
+{
+  "stage": "needs_attention",
+  "family": "ann_paper2019_reproduction",
+  "runtime_scenarios": [
+    {
+      "fixed_epoch": 150,
+      "planned_new_ANN_runs": 102,
+      "sensitivity_seeds_per_alternative": 3,
+      "logical_calibration_runs": 81,
+      "estimated_hours_with_10pct_overhead": 11.826852125000006
+    },
+    {
+      "fixed_epoch": 200,
+      "planned_new_ANN_runs": 102,
+      "sensitivity_seeds_per_alternative": 3,
+      "logical_calibration_runs": 81,
+      "estimated_hours_with_10pct_overhead": 15.546868333333338
+    }
+  ],
+  "convergence_completed": 3,
+  "reason": "Neither 150 nor 200 epochs meets the documented convergence checks; no arbitrary 300-epoch selection."
+}

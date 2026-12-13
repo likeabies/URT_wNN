@@ -1,0 +1,20 @@
+{
+  "family": "ann_fixed200_validation_calibration",
+  "stage": "endpoint",
+  "T": 50,
+  "model_seed": 17,
+  "w1": 1.0,
+  "w2": 0.32,
+  "epochs": 200,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 256,
+  "dropout": 0,
+  "weight_decay": 0,
+  "shuffle": true,
+  "device": "mps",
+  "validation": false,
+  "data_seed": 20191007,
+  "data_fingerprint": "9d91eb07995d74ca2282bc50bc24b1df336f883bcd6109be5c2526fe10c2033b",
+  "n_train": 120000
+}

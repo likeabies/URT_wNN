@@ -1,0 +1,128 @@
+[
+  {
+    "id": "R01",
+    "phase": "random",
+    "w2": 0.2,
+    "batch_size": 256,
+    "condition": 1
+  },
+  {
+    "id": "R02",
+    "phase": "random",
+    "w2": 0.3,
+    "batch_size": 256,
+    "condition": 2
+  },
+  {
+    "id": "R03",
+    "phase": "random",
+    "w2": 0.2,
+    "batch_size": 128,
+    "condition": 3
+  },
+  {
+    "id": "R04",
+    "phase": "random",
+    "w2": 0.4,
+    "batch_size": 256,
+    "condition": 4
+  },
+  {
+    "id": "R05",
+    "phase": "random",
+    "w2": 0.3,
+    "batch_size": 128,
+    "condition": 5
+  },
+  {
+    "id": "R06",
+    "phase": "random",
+    "w2": 0.2,
+    "batch_size": 512,
+    "condition": 6
+  },
+  {
+    "id": "R07",
+    "phase": "random",
+    "w2": 0.4,
+    "batch_size": 128,
+    "condition": 7
+  },
+  {
+    "id": "R08",
+    "phase": "random",
+    "w2": 0.3,
+    "batch_size": 512,
+    "condition": 8
+  },
+  {
+    "id": "O01",
+    "phase": "ordered",
+    "w2": 0.2,
+    "batch_size": 256,
+    "candidate": "ASC-020"
+  },
+  {
+    "id": "O02",
+    "phase": "ordered",
+    "w2": 0.2,
+    "batch_size": 256,
+    "candidate": "DESC-020"
+  },
+  {
+    "id": "O03",
+    "phase": "ordered",
+    "w2": 0.3,
+    "batch_size": 256,
+    "candidate": "ASC-030"
+  },
+  {
+    "id": "O04",
+    "phase": "ordered",
+    "w2": 0.3,
+    "batch_size": 256,
+    "candidate": "DESC-030"
+  },
+  {
+    "id": "O05",
+    "phase": "ordered",
+    "w2": 0.4,
+    "batch_size": 256,
+    "candidate": "ASC-040"
+  },
+  {
+    "id": "O06",
+    "phase": "ordered",
+    "w2": 0.4,
+    "batch_size": 256,
+    "candidate": "DESC-040"
+  },
+  {
+    "id": "O07",
+    "phase": "ordered",
+    "w2": 0.25,
+    "batch_size": 256,
+    "candidate": "ASC-025"
+  },
+  {
+    "id": "O08",
+    "phase": "ordered",
+    "w2": 0.25,
+    "batch_size": 256,
+    "candidate": "DESC-025"
+  },
+  {
+    "id": "O09",
+    "phase": "ordered",
+    "w2": 0.35,
+    "batch_size": 256,
+    "candidate": "ASC-035"
+  },
+  {
+    "id": "O10",
+    "phase": "ordered",
+    "w2": 0.35,
+    "batch_size": 256,
+    "candidate": "DESC-035"
+  }
+]

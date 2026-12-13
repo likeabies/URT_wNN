@@ -1,0 +1,13 @@
+{
+  "condition": "O01_ASC_w020_bs256",
+  "status": "resolved_by_explicit_user_retry_authorization",
+  "epoch": 1,
+  "batch": 1,
+  "T": 50,
+  "reason": "MPS float64 transfer TypeError",
+  "fix_validated": true,
+  "required_action": "Explicit user decision for the interrupted attempt; no automatic retry or advancement.",
+  "automation_id": "ordered-shared-rnn-16-condition-queue",
+  "resolved_at": 1793594408.343919,
+  "previous_attempt": "/Users/joganghyeon/URT_wNN/results/rnn_shared_length_20261029/infrastructure_failures/O01_ASC_w020_bs256_attempt01"
+}

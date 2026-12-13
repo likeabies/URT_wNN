@@ -1,0 +1,20 @@
+{
+  "family": "ann_paper2019_reproduction_w2_calibration",
+  "stage": "coarse",
+  "T": 100,
+  "model_seed": 17,
+  "w1": 1.0,
+  "w2": 0.4,
+  "epochs": 200,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 256,
+  "dropout": 0,
+  "weight_decay": 0,
+  "shuffle": true,
+  "device": "mps",
+  "validation": false,
+  "data_seed": 20191007,
+  "data_fingerprint": "c28a28df9c33582c4f41bf9e8053b8d21cc964012133198e077e0d7905f52c94",
+  "n_train": 120000
+}

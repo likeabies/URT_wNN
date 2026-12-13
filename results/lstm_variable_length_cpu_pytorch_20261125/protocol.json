@@ -1,0 +1,165 @@
+{
+  "conditions": [
+    {
+      "id": "R01",
+      "phase": "random",
+      "w2": 0.2,
+      "batch_size": 256,
+      "condition": 1
+    },
+    {
+      "id": "R02",
+      "phase": "random",
+      "w2": 0.3,
+      "batch_size": 256,
+      "condition": 2
+    },
+    {
+      "id": "R03",
+      "phase": "random",
+      "w2": 0.2,
+      "batch_size": 128,
+      "condition": 3
+    },
+    {
+      "id": "R04",
+      "phase": "random",
+      "w2": 0.4,
+      "batch_size": 256,
+      "condition": 4
+    },
+    {
+      "id": "R05",
+      "phase": "random",
+      "w2": 0.3,
+      "batch_size": 128,
+      "condition": 5
+    },
+    {
+      "id": "R06",
+      "phase": "random",
+      "w2": 0.2,
+      "batch_size": 512,
+      "condition": 6
+    },
+    {
+      "id": "R07",
+      "phase": "random",
+      "w2": 0.4,
+      "batch_size": 128,
+      "condition": 7
+    },
+    {
+      "id": "R08",
+      "phase": "random",
+      "w2": 0.3,
+      "batch_size": 512,
+      "condition": 8
+    },
+    {
+      "id": "O01",
+      "phase": "ordered",
+      "w2": 0.2,
+      "batch_size": 256,
+      "candidate": "ASC-020"
+    },
+    {
+      "id": "O02",
+      "phase": "ordered",
+      "w2": 0.2,
+      "batch_size": 256,
+      "candidate": "DESC-020"
+    },
+    {
+      "id": "O03",
+      "phase": "ordered",
+      "w2": 0.3,
+      "batch_size": 256,
+      "candidate": "ASC-030"
+    },
+    {
+      "id": "O04",
+      "phase": "ordered",
+      "w2": 0.3,
+      "batch_size": 256,
+      "candidate": "DESC-030"
+    },
+    {
+      "id": "O05",
+      "phase": "ordered",
+      "w2": 0.4,
+      "batch_size": 256,
+      "candidate": "ASC-040"
+    },
+    {
+      "id": "O06",
+      "phase": "ordered",
+      "w2": 0.4,
+      "batch_size": 256,
+      "candidate": "DESC-040"
+    },
+    {
+      "id": "O07",
+      "phase": "ordered",
+      "w2": 0.25,
+      "batch_size": 256,
+      "candidate": "ASC-025"
+    },
+    {
+      "id": "O08",
+      "phase": "ordered",
+      "w2": 0.25,
+      "batch_size": 256,
+      "candidate": "DESC-025"
+    },
+    {
+      "id": "O09",
+      "phase": "ordered",
+      "w2": 0.35,
+      "batch_size": 256,
+      "candidate": "ASC-035"
+    },
+    {
+      "id": "O10",
+      "phase": "ordered",
+      "w2": 0.35,
+      "batch_size": 256,
+      "candidate": "DESC-035"
+    }
+  ],
+  "hashes": {
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/paper2019_rnn.py": "25110d542f168097f67046c188214da53f5f38e28c02230c37e3c64fefae27a0",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/integration_order_finetuning.py": "7519724079998d6578e1d24593b9839033f2fb67d1e88e5e412aaf01d8ed73ff",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/sequential_t_lstm.py": "130cb90fbf9873b030d383690d9f1dee05c507639cebea095e59a32c13cfab52",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/lstm_rho_aux.py": "5e45ccb1682f40178fe592c6447e6a56e088b8184bafd6c40831027a2a9eaa61",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/integration_order_ablations.py": "5e10165a4bfd09dbcf9a562476bb707cf9981a1ef921bb3a5a57ad593da32fea",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/integration_order_lstm.py": "8c96549e27dc6381fcd41c020409ffded9bd913d66133f83fa6791341fb12266",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/adf_utils.py": "7a645ec868902fa7bc735937dcbca55921b2d9ca4777a125192e471e8987c64c",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/grid50_step_audit.py": "64784aa9fde3bf5a58568ae72db56f39ef3955b7ffbcaa34c7058e46efb3d5d6",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/model.py": "6fdb23288281e791f63259e1ba76443e7839d8aea225311364294f92f1971cbe",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/length_recovery.py": "371262e324c9f3c9c43eb32bf7f837756ddeb3585e87412e532b17b91e99a7b7",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/utils.py": "01d6c7756476361f023c63e34ce6712e54f7891e1b34b9532a7e8912dfced667",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/cpu_pytorch_lstm.py": "8e1516d8664f72141411b89702ab63c0d09872bc2a1dc3941b2cf05173d5c10c",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/train.py": "a65278ad860e4917c77f9d2cc0e5db0110595346120c776d261fb4f8d5ce29a6",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/integration_order_lstm_I3.py": "1bf013da76e0d0bdfb3c28379f3ac8d9a23836c684ecf34e993a3b2dae1ec649",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/evaluate.py": "7e20b02c57b9cc78c7974a61f579e6a534a713594c765670a0698a3e85ee8bdc",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/grid50_gradient_clipping.py": "dee7004bbff7bd37727b9610fbba12d88e4781e9b8d5b6891bf774e0ac4c7eb9",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/variable_length_lstm.py": "757a35dea6e0c0fdc7e8b884da93caba5bf219ffc680f0de8cf0aa1347ae2ccc",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/src/data.py": "3b2e08dbe0193f9b9a5ee8e93c113629f12d487c918238099f955125d6e79796",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/control_lstm_cpu_pytorch.py": "d99d754783c5e7ace62457dc0e6430eaadf492539ec5bae8cc9f56930bf6d013",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/run_lstm_cpu_pytorch.py": "ba7cd5c5b54f7ba9aa6d8c09d21df93b500b89a37e23e64be7aa994732d42ffd",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/run_lstm_cpu_ordered.py": "1b58976f046458abc95676ee67e98f642ec22ef71c0d93373e2d5f248c152247",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/lstm_cpu_common.py": "889d154bbffb461f09f691955f2aa9e067c338060209725a189ab35f2ac4ef3b",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/Users/joganghyeon/URT_wNN/lstm_cpu_pytorch_runtime_20261125/scripts/run_lstm_cpu_random.py": "dd4aa980bbe4e6963b6a53818b40fc01747eb0fc1df49642ef32a3defa7205d7",
+    "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_pytorch_20261125/conditions.json": "3dce446e26a5a9bab93715697533bfed21736eb514080a341b12249ed0cd650a",
+    "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_pytorch_20261125/random_config.json": "762b043a5b3cf1d5efd6410a1d6c12654d0dfcef2fe0c316dcf8938db04901d1",
+    "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_pytorch_20261125/ordered_config.json": "6ae4c6e0a3ffcb48fad4fa4bf8a7df2e11dd8e57fc0278609f9d720264a44f9d"
+  },
+  "optimizer": "torch.optim.Adam",
+  "retrieval": "output[batch_index, lengths - 1]",
+  "max_norm": 9553.912684754807,
+  "threads": 4,
+  "interop_threads": 8
+}

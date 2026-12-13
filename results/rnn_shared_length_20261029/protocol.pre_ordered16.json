@@ -1,0 +1,187 @@
+{
+  "epochs": 200,
+  "device": "mps",
+  "dtype": "float32",
+  "data_seed": 20191007,
+  "model_seed": 7,
+  "max_norm": 9553.912684754807,
+  "safe_adam": "pending_confirmation",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "foreach": false,
+    "fused": false
+  },
+  "rhos": [
+    1,
+    0.99,
+    0.95,
+    0.9,
+    0.5,
+    0.2
+  ],
+  "betas": [
+    0.99,
+    0.95,
+    0.9,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.1,
+    0
+  ],
+  "random_counts": {
+    "50": 60000,
+    "100": 60000,
+    "150": 60000,
+    "200": 60000,
+    "250": 60000,
+    "300": 60000,
+    "350": 60000,
+    "400": 60000,
+    "450": 60000,
+    "500": 60000
+  },
+  "ordered_counts": {
+    "50": 31580,
+    "75": 31580,
+    "100": 31580,
+    "125": 31580,
+    "150": 31580,
+    "175": 31580,
+    "200": 31580,
+    "225": 31580,
+    "250": 31580,
+    "275": 31578,
+    "300": 31578,
+    "325": 31578,
+    "350": 31578,
+    "375": 31578,
+    "400": 31578,
+    "425": 31578,
+    "450": 31578,
+    "475": 31578,
+    "500": 31578
+  },
+  "cell_allocation": "Within each class distribute quotient plus one to the earliest remainder cells in listed rho/beta order.",
+  "normalization": "Existing normalize_ann_series: per-series centering and max-absolute scaling.",
+  "architecture": "Existing Paper2019RNNClassifier: tanh, hidden=30, one layer, dropout=0, final h_n[-1] -> Linear(30,2)",
+  "candidates": [
+    {
+      "id": "R01_w020_bs256",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.2,
+      "batch_size": 256
+    },
+    {
+      "id": "R02_w030_bs256",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.3,
+      "batch_size": 256
+    },
+    {
+      "id": "R03_w020_bs128",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.2,
+      "batch_size": 128
+    },
+    {
+      "id": "R04_w040_bs256",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.4,
+      "batch_size": 256
+    },
+    {
+      "id": "R05_w030_bs128",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.3,
+      "batch_size": 128
+    },
+    {
+      "id": "R06_w020_bs512",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.2,
+      "batch_size": 512
+    },
+    {
+      "id": "R07_w040_bs128",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.4,
+      "batch_size": 128
+    },
+    {
+      "id": "R08_w030_bs512",
+      "family": "random",
+      "ordering": "random",
+      "w2": 0.3,
+      "batch_size": 512
+    },
+    {
+      "id": "O01_ASC_020",
+      "family": "ordered",
+      "ordering": "ascending",
+      "w2": 0.2,
+      "batch_size": 256
+    },
+    {
+      "id": "O02_DESC_020",
+      "family": "ordered",
+      "ordering": "descending",
+      "w2": 0.2,
+      "batch_size": 256
+    },
+    {
+      "id": "O03_ASC_030",
+      "family": "ordered",
+      "ordering": "ascending",
+      "w2": 0.3,
+      "batch_size": 256
+    },
+    {
+      "id": "O04_DESC_030",
+      "family": "ordered",
+      "ordering": "descending",
+      "w2": 0.3,
+      "batch_size": 256
+    },
+    {
+      "id": "O05_ASC_040",
+      "family": "ordered",
+      "ordering": "ascending",
+      "w2": 0.4,
+      "batch_size": 256
+    },
+    {
+      "id": "O06_DESC_040",
+      "family": "ordered",
+      "ordering": "descending",
+      "w2": 0.4,
+      "batch_size": 256
+    }
+  ],
+  "code_sha256": {
+    "scripts/run_rnn_shared_length.py": "4186ac8c6d03058ee03709ecf773d802c375eb4658166d39f1f5b8187c240848",
+    "scripts/control_rnn_shared_length.py": "ae3cd6503abb660d29eee78f725b8076267a9cce6119d5bc356e19dd5e780246",
+    "src/data.py": "3b2e08dbe0193f9b9a5ee8e93c113629f12d487c918238099f955125d6e79796",
+    "src/paper2019_rnn.py": "25110d542f168097f67046c188214da53f5f38e28c02230c37e3c64fefae27a0",
+    "src/train.py": "a65278ad860e4917c77f9d2cc0e5db0110595346120c776d261fb4f8d5ce29a6"
+  }
+}

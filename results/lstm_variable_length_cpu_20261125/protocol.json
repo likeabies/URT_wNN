@@ -1,0 +1,164 @@
+{
+  "upstream_commit": "edf07ab4f1469fb2043c5081ecb22b6797d3e7ad",
+  "conditions": [
+    {
+      "id": "R01",
+      "phase": "random",
+      "w2": 0.2,
+      "batch_size": 256,
+      "condition": 1
+    },
+    {
+      "id": "R02",
+      "phase": "random",
+      "w2": 0.3,
+      "batch_size": 256,
+      "condition": 2
+    },
+    {
+      "id": "R03",
+      "phase": "random",
+      "w2": 0.2,
+      "batch_size": 128,
+      "condition": 3
+    },
+    {
+      "id": "R04",
+      "phase": "random",
+      "w2": 0.4,
+      "batch_size": 256,
+      "condition": 4
+    },
+    {
+      "id": "R05",
+      "phase": "random",
+      "w2": 0.3,
+      "batch_size": 128,
+      "condition": 5
+    },
+    {
+      "id": "R06",
+      "phase": "random",
+      "w2": 0.2,
+      "batch_size": 512,
+      "condition": 6
+    },
+    {
+      "id": "R07",
+      "phase": "random",
+      "w2": 0.4,
+      "batch_size": 128,
+      "condition": 7
+    },
+    {
+      "id": "R08",
+      "phase": "random",
+      "w2": 0.3,
+      "batch_size": 512,
+      "condition": 8
+    },
+    {
+      "id": "O01",
+      "phase": "ordered",
+      "w2": 0.2,
+      "batch_size": 256,
+      "candidate": "ASC-020"
+    },
+    {
+      "id": "O02",
+      "phase": "ordered",
+      "w2": 0.2,
+      "batch_size": 256,
+      "candidate": "DESC-020"
+    },
+    {
+      "id": "O03",
+      "phase": "ordered",
+      "w2": 0.3,
+      "batch_size": 256,
+      "candidate": "ASC-030"
+    },
+    {
+      "id": "O04",
+      "phase": "ordered",
+      "w2": 0.3,
+      "batch_size": 256,
+      "candidate": "DESC-030"
+    },
+    {
+      "id": "O05",
+      "phase": "ordered",
+      "w2": 0.4,
+      "batch_size": 256,
+      "candidate": "ASC-040"
+    },
+    {
+      "id": "O06",
+      "phase": "ordered",
+      "w2": 0.4,
+      "batch_size": 256,
+      "candidate": "DESC-040"
+    },
+    {
+      "id": "O07",
+      "phase": "ordered",
+      "w2": 0.25,
+      "batch_size": 256,
+      "candidate": "ASC-025"
+    },
+    {
+      "id": "O08",
+      "phase": "ordered",
+      "w2": 0.25,
+      "batch_size": 256,
+      "candidate": "DESC-025"
+    },
+    {
+      "id": "O09",
+      "phase": "ordered",
+      "w2": 0.35,
+      "batch_size": 256,
+      "candidate": "ASC-035"
+    },
+    {
+      "id": "O10",
+      "phase": "ordered",
+      "w2": 0.35,
+      "batch_size": 256,
+      "candidate": "DESC-035"
+    }
+  ],
+  "hashes": {
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/paper2019_rnn.py": "25110d542f168097f67046c188214da53f5f38e28c02230c37e3c64fefae27a0",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/integration_order_finetuning.py": "7519724079998d6578e1d24593b9839033f2fb67d1e88e5e412aaf01d8ed73ff",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/sequential_t_lstm.py": "130cb90fbf9873b030d383690d9f1dee05c507639cebea095e59a32c13cfab52",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/lstm_rho_aux.py": "5e45ccb1682f40178fe592c6447e6a56e088b8184bafd6c40831027a2a9eaa61",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/integration_order_ablations.py": "5e10165a4bfd09dbcf9a562476bb707cf9981a1ef921bb3a5a57ad593da32fea",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/integration_order_lstm.py": "8c96549e27dc6381fcd41c020409ffded9bd913d66133f83fa6791341fb12266",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/adf_utils.py": "7a645ec868902fa7bc735937dcbca55921b2d9ca4777a125192e471e8987c64c",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/grid50_safe_adam.py": "224bb0692d015d63437cb5d6a5241c155c94cf184d2663a1fabc7ad61c9c2025",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/grid50_step_audit.py": "64784aa9fde3bf5a58568ae72db56f39ef3955b7ffbcaa34c7058e46efb3d5d6",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/model.py": "6fdb23288281e791f63259e1ba76443e7839d8aea225311364294f92f1971cbe",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/length_recovery.py": "371262e324c9f3c9c43eb32bf7f837756ddeb3585e87412e532b17b91e99a7b7",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/utils.py": "01d6c7756476361f023c63e34ce6712e54f7891e1b34b9532a7e8912dfced667",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/train.py": "a65278ad860e4917c77f9d2cc0e5db0110595346120c776d261fb4f8d5ce29a6",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/integration_order_lstm_I3.py": "1bf013da76e0d0bdfb3c28379f3ac8d9a23836c684ecf34e993a3b2dae1ec649",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/evaluate.py": "7e20b02c57b9cc78c7974a61f579e6a534a713594c765670a0698a3e85ee8bdc",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/grid50_gradient_clipping.py": "dee7004bbff7bd37727b9610fbba12d88e4781e9b8d5b6891bf774e0ac4c7eb9",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/variable_length_lstm.py": "13b64c5cafa465ed4bc53ba3d0a3ec1283e2ed79cb0f4f6812f094f8a5c33076",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/src/data.py": "3b2e08dbe0193f9b9a5ee8e93c113629f12d487c918238099f955125d6e79796",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/scripts/run_lstm_cpu_ordered.py": "69ba452319d3d1c394c869f38612f1c50b3b09ae60bec2a3376360231398ae37",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/scripts/lstm_cpu_common.py": "c70dfa5e5aef96053b263af4b602fbf3c4f2ed900f1236a92716e903f81cb138",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/scripts/run_lstm_cpu_random.py": "93ec17435f3d3654725175a147e24faf8d6db82a79cdfe335e4fecc5adaf8440",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/scripts/control_lstm_variable_length_cpu.py": "1f5c7271ac7ac15286340db5bfbcd15d5d6d3d5e5ec73b91802567ca0bddc5c5",
+    "/Users/joganghyeon/URT_wNN_cpu_20261125/scripts/run_lstm_variable_length_cpu.py": "a3f94c917d9b8d0007800bf93cf50fa07b184352b79fc8afde30b9039379d3d4",
+    "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_20261125/random_config.json": "93b5f9c881da56027f1412c70f4b4e608797f33a6de1199cf6f275c9c2e585ca",
+    "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_20261125/ordered_config.json": "c696f7126238090b90f4bb3244a7dc56eaea07716998f3521fc96823e13e79a5",
+    "/Users/joganghyeon/URT_wNN/results/lstm_variable_length_cpu_20261125/conditions.json": "3dce446e26a5a9bab93715697533bfed21736eb514080a341b12249ed0cd650a"
+  },
+  "cpu_threads": 4,
+  "cpu_interop_threads": 8,
+  "thread_evidence": "Prior CPU RNN source and config specify no thread override; same venv defaults measured as 4/8. Historical actual thread counts were not recorded.",
+  "python": "/Users/joganghyeon/URT_wNN/.venv/bin/python"
+}

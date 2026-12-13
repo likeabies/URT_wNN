@@ -1,0 +1,45 @@
+{
+  "family": "ann_paper2019_seedwise_linear_calibration",
+  "T_values": [
+    50,
+    100,
+    250
+  ],
+  "model_seeds": [
+    7,
+    17,
+    27
+  ],
+  "target": 0.05,
+  "train_seed": 20191007,
+  "validation_seed": 20261013,
+  "test_seed": 20261008,
+  "epochs": 200,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 256,
+  "architecture": "existing ANNClassifier",
+  "early_stopping": false,
+  "calibration": "per-T-per-model-seed OLS size = b0 + b1*w2",
+  "train_source": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+  "T250_train_extension_source": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/run_manifest.json",
+  "validation_source": "results/ann_paper2019_reproduction/fixed200_validation_calibration/run_manifest.json",
+  "validation_stage_filter": [
+    "endpoint",
+    "bracket_extension"
+  ],
+  "fine_points_used": false,
+  "clipping": false,
+  "grid_projection": false,
+  "test_based_selection": false,
+  "independent_test_reference": "results/ann_paper2019_reproduction/independent_test/test_manifest.json",
+  "expected_test_fingerprints": {
+    "50": "d1513a67d48f6f689ceabe1f84c383b7e7518a235529f07c9cc5d119f36230e0",
+    "100": "04aaa1699cc91799f9c3ae32421f58a5d679584d24d1d5f3e62d4071046a64aa",
+    "250": "e95d95a0efc66894dcde26bd9d9cda1ca2cff288389605f189cf8ac78b1cd7ce"
+  },
+  "prompt_T50_fingerprint": "d1513a67af8ca62a4658f002e2ebe1b7e7518a235529f07c9cc5d119f36230e0",
+  "prompt_T50_fingerprint_matches_official": false,
+  "wandb_group": "ann_paper2019_seedwise_linear_calibration",
+  "no_source_code_training_changes": true
+}

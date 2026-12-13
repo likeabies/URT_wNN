@@ -1,0 +1,241 @@
+{
+  "status": "complete",
+  "started_at": "2026-10-13T05:14:50.994470+00:00",
+  "test_seed": 20261008,
+  "T_values": [
+    50,
+    100,
+    250
+  ],
+  "model_seeds": [
+    7,
+    17,
+    27
+  ],
+  "selected_w2": {
+    "50": 0.375,
+    "100": 0.4375,
+    "250": 0.6375
+  },
+  "n_per_cell": 1000,
+  "cells_per_T": 16,
+  "total_unique_test_series": 48000,
+  "checkpoints": [
+    {
+      "T": 50,
+      "w2": 0.375,
+      "model_seed": 7,
+      "epoch": 200,
+      "hidden_size": 20,
+      "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_fine_T50_w2-0.375_ms-7_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "077a65a2298495cd554767419390379b80f6514a232dba4fc83d16e7162e4d42",
+      "training_fingerprint": "9d91eb07995d74ca2282bc50bc24b1df336f883bcd6109be5c2526fe10c2033b",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+      "calibration_manifest_sha256": "abea2913673418d626fe2bad35bf27dcc8505945680629814e95743d048bf56a",
+      "training_type_i_error": 0.04745,
+      "training_power": 0.4886
+    },
+    {
+      "T": 50,
+      "w2": 0.375,
+      "model_seed": 17,
+      "epoch": 200,
+      "hidden_size": 20,
+      "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_fine_T50_w2-0.375_ms-17_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "1e1707275c3661825c179b7e19f29e8ec095655f6a323ca5711bd9f80ff766fc",
+      "training_fingerprint": "9d91eb07995d74ca2282bc50bc24b1df336f883bcd6109be5c2526fe10c2033b",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+      "calibration_manifest_sha256": "abea2913673418d626fe2bad35bf27dcc8505945680629814e95743d048bf56a",
+      "training_type_i_error": 0.049883333333333335,
+      "training_power": 0.48955
+    },
+    {
+      "T": 50,
+      "w2": 0.375,
+      "model_seed": 27,
+      "epoch": 200,
+      "hidden_size": 20,
+      "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_fine_T50_w2-0.375_ms-27_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "176037bcfa544415ae68c646b149a3a0275248f300e91a955ec3797f8a53d47d",
+      "training_fingerprint": "9d91eb07995d74ca2282bc50bc24b1df336f883bcd6109be5c2526fe10c2033b",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+      "calibration_manifest_sha256": "abea2913673418d626fe2bad35bf27dcc8505945680629814e95743d048bf56a",
+      "training_type_i_error": 0.05268333333333333,
+      "training_power": 0.49545
+    },
+    {
+      "T": 100,
+      "w2": 0.4375,
+      "model_seed": 7,
+      "epoch": 200,
+      "hidden_size": 50,
+      "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_fine_T100_w2-0.4375_ms-7_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "8c59bdce1931317e0c9fe8e901eb21fdc554f7da336a6039689552815de56cd9",
+      "training_fingerprint": "c28a28df9c33582c4f41bf9e8053b8d21cc964012133198e077e0d7905f52c94",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+      "calibration_manifest_sha256": "abea2913673418d626fe2bad35bf27dcc8505945680629814e95743d048bf56a",
+      "training_type_i_error": 0.04886666666666667,
+      "training_power": 0.64565
+    },
+    {
+      "T": 100,
+      "w2": 0.4375,
+      "model_seed": 17,
+      "epoch": 200,
+      "hidden_size": 50,
+      "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_fine_T100_w2-0.4375_ms-17_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "bb5c5ad06e4f3af0f142efd36984cc98b21f90f8269f79775f26c960e0749878",
+      "training_fingerprint": "c28a28df9c33582c4f41bf9e8053b8d21cc964012133198e077e0d7905f52c94",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+      "calibration_manifest_sha256": "abea2913673418d626fe2bad35bf27dcc8505945680629814e95743d048bf56a",
+      "training_type_i_error": 0.04638333333333333,
+      "training_power": 0.6407333333333334
+    },
+    {
+      "T": 100,
+      "w2": 0.4375,
+      "model_seed": 27,
+      "epoch": 200,
+      "hidden_size": 50,
+      "path": "results/ann_paper2019_reproduction/w2_calibration/ann_paper2019_reproduction_w2_calibration_fine_T100_w2-0.4375_ms-27_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "5d0feea2aff1f38b5ae75c30e40bb56ce0aa62d88f0c2e55916a81ec31dd7835",
+      "training_fingerprint": "c28a28df9c33582c4f41bf9e8053b8d21cc964012133198e077e0d7905f52c94",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration/run_manifest.json",
+      "calibration_manifest_sha256": "abea2913673418d626fe2bad35bf27dcc8505945680629814e95743d048bf56a",
+      "training_type_i_error": 0.05898333333333333,
+      "training_power": 0.6711833333333334
+    },
+    {
+      "T": 250,
+      "w2": 0.6375,
+      "model_seed": 7,
+      "epoch": 200,
+      "hidden_size": 50,
+      "path": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/ann_paper2019_reproduction_w2_calibration_t250_extension_extension_fine_T250_w2-0.6375_ms-7_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "0de5129031ec6081ff7584d7b5a758e76c23fffc44df6039e0bc8f44081295e6",
+      "training_fingerprint": "0eed45981b8b6b84341d86f75244aad23eb541ec78c2c45dbdad66e617cc6758",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/run_manifest.json",
+      "calibration_manifest_sha256": "0e41e4b14dd22cdad4c936ed6d5f27904a954636392ef4eebc2c81467d452957",
+      "training_type_i_error": 0.0458,
+      "training_power": 0.8259166666666666
+    },
+    {
+      "T": 250,
+      "w2": 0.6375,
+      "model_seed": 17,
+      "epoch": 200,
+      "hidden_size": 50,
+      "path": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/ann_paper2019_reproduction_w2_calibration_t250_extension_extension_fine_T250_w2-0.6375_ms-17_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "320bdabea87ba226c5abf05fe2f439b1f3a00d8f87852b348d997a0e84e52381",
+      "training_fingerprint": "0eed45981b8b6b84341d86f75244aad23eb541ec78c2c45dbdad66e617cc6758",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/run_manifest.json",
+      "calibration_manifest_sha256": "0e41e4b14dd22cdad4c936ed6d5f27904a954636392ef4eebc2c81467d452957",
+      "training_type_i_error": 0.04951666666666667,
+      "training_power": 0.8311333333333333
+    },
+    {
+      "T": 250,
+      "w2": 0.6375,
+      "model_seed": 27,
+      "epoch": 200,
+      "hidden_size": 50,
+      "path": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/ann_paper2019_reproduction_w2_calibration_t250_extension_extension_fine_T250_w2-0.6375_ms-27_lr-0.001_bs-256/epoch_200.pt",
+      "sha256": "a535fea22ca68f5d97116b80bd31fc9325b8c8963fc963949180c8bd6cf610db",
+      "training_fingerprint": "0eed45981b8b6b84341d86f75244aad23eb541ec78c2c45dbdad66e617cc6758",
+      "calibration_manifest": "results/ann_paper2019_reproduction/w2_calibration_t250_extension/run_manifest.json",
+      "calibration_manifest_sha256": "0e41e4b14dd22cdad4c936ed6d5f27904a954636392ef4eebc2c81467d452957",
+      "training_type_i_error": 0.0549,
+      "training_power": 0.8318833333333333
+    }
+  ],
+  "training_performed": false,
+  "test_only": true,
+  "test_based_selection": false,
+  "wandb_group": "ann_paper2019_reproduction_independent_test",
+  "evaluation_runs": [
+    {
+      "T": 50,
+      "seed": 7,
+      "id": "vx2sy80h",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/vx2sy80h",
+      "status": "finished"
+    },
+    {
+      "T": 50,
+      "seed": 17,
+      "id": "m93jtpy0",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/m93jtpy0",
+      "status": "finished"
+    },
+    {
+      "T": 50,
+      "seed": 27,
+      "id": "n7856mod",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/n7856mod",
+      "status": "finished"
+    },
+    {
+      "T": 100,
+      "seed": 7,
+      "id": "ir5jasas",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/ir5jasas",
+      "status": "finished"
+    },
+    {
+      "T": 100,
+      "seed": 17,
+      "id": "euazub4d",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/euazub4d",
+      "status": "finished"
+    },
+    {
+      "T": 100,
+      "seed": 27,
+      "id": "m8n7blk0",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/m8n7blk0",
+      "status": "finished"
+    },
+    {
+      "T": 250,
+      "seed": 7,
+      "id": "lckbj1gi",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/lckbj1gi",
+      "status": "finished"
+    },
+    {
+      "T": 250,
+      "seed": 17,
+      "id": "82yvy7xq",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/82yvy7xq",
+      "status": "finished"
+    },
+    {
+      "T": 250,
+      "seed": 27,
+      "id": "4jcw7nwd",
+      "url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/4jcw7nwd",
+      "status": "finished"
+    }
+  ],
+  "git_sha": "dde201249ac598c7dfbbd4dab1a146a4191d2cec",
+  "environment": {
+    "numpy": "2.2.6",
+    "torch": "2.7.1",
+    "wandb": "0.30.0"
+  },
+  "source_hashes": {
+    "src/data.py": "3b2e08dbe0193f9b9a5ee8e93c113629f12d487c918238099f955125d6e79796",
+    "src/model.py": "6fdb23288281e791f63259e1ba76443e7839d8aea225311364294f92f1971cbe",
+    "src/train.py": "a65278ad860e4917c77f9d2cc0e5db0110595346120c776d261fb4f8d5ce29a6",
+    "src/evaluate.py": "7e20b02c57b9cc78c7974a61f579e6a534a713594c765670a0698a3e85ee8bdc",
+    "src/utils.py": "01d6c7756476361f023c63e34ce6712e54f7891e1b34b9532a7e8912dfced667",
+    "scripts/run_ann_paper2019.py": "21f1c3c132018e1db5d8e78ff1fd96b01dc18e3c4250731e154455e16749f62c",
+    "configs/ann_paper2019_test_reference.json": "ce68a412bf71d19f372c6be57663c2722a4b66610db697666056c4241949a5d6",
+    "scripts/run_ann_independent_test.py": "e114d15b5b2d5dc856f7c0219fe199e74a52394747cc08dd8f99c02e0e02c91a"
+  },
+  "finished_at": "2026-10-13T05:15:47.264212+00:00",
+  "evaluation_count": 9,
+  "cell_seed_records": 144,
+  "comparison_cells": 48,
+  "runtime_seconds": 56.26090812496841
+}

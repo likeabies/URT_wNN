@@ -1,0 +1,197 @@
+{
+  "T": 250,
+  "model_seed": 7,
+  "calibration_method": "train",
+  "regression_point_count": 10,
+  "regression_w2_values": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65
+  ],
+  "regression_empirical_sizes": [
+    0.004883333333333333,
+    0.00995,
+    0.013866666666666666,
+    0.0178,
+    0.02525,
+    0.027966666666666667,
+    0.03405,
+    0.03941666666666667,
+    0.0429,
+    0.04998333333333333
+  ],
+  "b0": -0.015417676767676764,
+  "b1": 0.09888080808080806,
+  "regression_R2": 0.9961707266960861,
+  "w2_star": 0.6615811302251462,
+  "train_type_i_error": 0.05213333333333333,
+  "validation_type_i_error": 0.08573333333333333,
+  "independent_test_type_i_error": 0.0815,
+  "independent_test_size_by_beta": [
+    {
+      "rho": 1.0,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.088,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.086,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.075,
+      "interpretation": "type_i_error"
+    },
+    {
+      "rho": 1.0,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.077,
+      "interpretation": "type_i_error"
+    }
+  ],
+  "independent_test_power_by_rho": [
+    {
+      "rho": 0.95,
+      "mean_power": 0.8305
+    },
+    {
+      "rho": 0.9,
+      "mean_power": 0.98625
+    },
+    {
+      "rho": 0.8,
+      "mean_power": 0.99975
+    }
+  ],
+  "independent_test_power_by_rho_beta": [
+    {
+      "rho": 0.8,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 1.0,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.999,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 1.0,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.8,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 1.0,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.988,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.983,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.99,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.9,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.984,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.0,
+      "n": 1000,
+      "rejection_rate": 0.856,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.3,
+      "n": 1000,
+      "rejection_rate": 0.823,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.6,
+      "n": 1000,
+      "rejection_rate": 0.806,
+      "interpretation": "power"
+    },
+    {
+      "rho": 0.95,
+      "beta": 0.9,
+      "n": 1000,
+      "rejection_rate": 0.837,
+      "interpretation": "power"
+    }
+  ],
+  "mean_independent_test_power": 0.9388333333333333,
+  "checkpoint_path": "results/ann_paper2019_reproduction/seedwise_linear_calibration/training_runs/ann_paper2019_seedwise_linear_calibration_linear_train_T250_w2-0.6615811302_ms-7_lr-0.001_bs-256/epoch_200.pt",
+  "checkpoint_sha256": "0cf9ee4abd2671dd1b670b9a5b03dfff2f9b4d99ac027a27f97ab80aeb397a19",
+  "training_result_path": "results/ann_paper2019_reproduction/seedwise_linear_calibration/training_runs/ann_paper2019_seedwise_linear_calibration_linear_train_T250_w2-0.6615811302_ms-7_lr-0.001_bs-256",
+  "train_wandb_id": "ot0twatf",
+  "train_wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/ot0twatf",
+  "independent_test_wandb_id": "l8e05e9x",
+  "independent_test_wandb_url": "https://wandb.ai/rdces-chung-ang-university/URT_wNN/runs/l8e05e9x",
+  "train_metrics": {
+    "accuracy": 0.8897666666666667,
+    "empirical_size": 0.05213333333333333,
+    "empirical_power": 0.8316666666666667,
+    "loss": 0.20194019927978515,
+    "n": 120000
+  },
+  "validation_metrics": {
+    "accuracy": 0.9142666666666667,
+    "empirical_size": 0.08573333333333333,
+    "empirical_power": 0.0,
+    "loss": 0.22362141438325245,
+    "n": 60000
+  },
+  "independent_test_metrics": {
+    "accuracy": 0.93375,
+    "empirical_size": 0.0815,
+    "empirical_power": 0.9388333333333333,
+    "loss": 0.1311752210855484,
+    "n": 16000
+  },
+  "status": "finished"
+}

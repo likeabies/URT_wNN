@@ -1,0 +1,144 @@
+{
+  "family": "ann_fixed200_validation_calibration",
+  "T": [
+    50,
+    100,
+    250
+  ],
+  "initial_endpoints": {
+    "50": [
+      0.32,
+      0.37
+    ],
+    "100": [
+      0.32,
+      0.4
+    ],
+    "250": [
+      0.4,
+      0.52
+    ]
+  },
+  "model_seeds": [
+    7,
+    17,
+    27
+  ],
+  "epochs": 200,
+  "training_seed": 20191007,
+  "validation_seed": 20261013,
+  "old_test_seed": 20261008,
+  "new_test_seed": 20261014,
+  "target": 0.05,
+  "safety_range": [
+    0.05,
+    1.0
+  ],
+  "validation_betas": [
+    0.99,
+    0.95,
+    0.9,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.1,
+    0.0
+  ],
+  "validation_n_per_beta": 5000,
+  "new_test_rhos": [
+    1.0,
+    0.95,
+    0.9,
+    0.8
+  ],
+  "new_test_betas": [
+    0.9,
+    0.6,
+    0.3,
+    0.0
+  ],
+  "new_test_n_per_cell": 1000,
+  "validation_in_optimizer": false,
+  "early_stopping": false,
+  "small_endpoint_delta": 0.0005,
+  "diagnostic_rule": "One midpoint for small/reversed slope; continue only if midpoint resolves direction; otherwise needs_attention",
+  "safety_boundary_rule": "Clip one proposed endpoint to boundary, never exceed range",
+  "candidate_rule": "Nearest 12-beta validation mean to 0.05; exact tie lower w2",
+  "training_config": {
+    "family": "ann_fixed200_validation_calibration",
+    "T_values": [
+      50,
+      100,
+      250
+    ],
+    "model_seeds": [
+      7,
+      17,
+      27
+    ],
+    "data_seed": 20191007,
+    "test_seed": 20261008,
+    "rhos": [
+      1,
+      0.99,
+      0.95,
+      0.9,
+      0.5,
+      0.2
+    ],
+    "betas": [
+      0.99,
+      0.95,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1,
+      0.0
+    ],
+    "w2_values": [
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "checkpoints": [
+      50,
+      100,
+      150,
+      200,
+      300
+    ],
+    "epoch_candidates": [
+      150,
+      200
+    ],
+    "stability_relative_loss": 0.02,
+    "stability_absolute_rate": 0.01,
+    "sensitivity_relative_loss": 0.05,
+    "sensitivity_absolute_rate": 0.03,
+    "polynomial_relative_root_difference": 0.05,
+    "polynomial_absolute_root_difference": 0.01,
+    "lr": 0.001,
+    "batch_size": 256,
+    "estimated_train_seconds_per_epoch": {
+      "50": 2.354589,
+      "100": 2.42474,
+      "250": 2.488411
+    },
+    "runtime_budget_hours": 16
+  }
+}

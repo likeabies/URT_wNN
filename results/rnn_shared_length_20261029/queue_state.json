@@ -1,0 +1,349 @@
+{
+  "phase": "ordered_rnn_16",
+  "checked_at": 1797154651.8448582,
+  "upstream_commit": "9cb02bd3b93238dcd26c51a40392b4006ca1b722",
+  "safe_adam_path": "src/grid50_safe_adam.py",
+  "safe_adam_sha256": "224bb0692d015d63437cb5d6a5241c155c94cf184d2663a1fabc7ad61c9c2025",
+  "attempts": [
+    {
+      "condition": {
+        "id": "O01_ASC_w020_bs256",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.2,
+        "batch_size": 256
+      },
+      "candidate": "O01_ASC_w020_bs256",
+      "status": "completed",
+      "started_at": 1793594408.3725262,
+      "completed_epochs": 200,
+      "pid": 15446,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 2356,
+      "T": 500,
+      "updated_at": 1793685204.845346,
+      "device": "mps:0",
+      "epoch_seconds": 455.03415866708383
+    },
+    {
+      "condition": {
+        "id": "O01_DESC_w020_bs256",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.2,
+        "batch_size": 256
+      },
+      "candidate": "O01_DESC_w020_bs256",
+      "status": "completed",
+      "started_at": 1793686185.879992,
+      "completed_epochs": 200,
+      "pid": 23110,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 2356,
+      "T": 50,
+      "updated_at": 1793777062.926201,
+      "device": "mps:0",
+      "epoch_seconds": 456.87890670774505
+    },
+    {
+      "condition": {
+        "id": "O02_ASC_w030_bs256",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.3,
+        "batch_size": 256
+      },
+      "candidate": "O02_ASC_w030_bs256",
+      "status": "completed",
+      "started_at": 1793778082.6846468,
+      "completed_epochs": 200,
+      "pid": 30277,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 2356,
+      "T": 500,
+      "updated_at": 1793869408.0541701,
+      "device": "mps:0",
+      "epoch_seconds": 456.7562943752855
+    },
+    {
+      "condition": {
+        "id": "O02_DESC_w030_bs256",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.3,
+        "batch_size": 256
+      },
+      "candidate": "O02_DESC_w030_bs256",
+      "status": "completed",
+      "started_at": 1793886120.090073,
+      "completed_epochs": 200,
+      "pid": 37556,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 2356,
+      "T": 50,
+      "updated_at": 1793976968.933664,
+      "device": "mps:0",
+      "epoch_seconds": 457.6474026250653
+    },
+    {
+      "condition": {
+        "id": "O03_ASC_w020_bs128",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.2,
+        "batch_size": 128
+      },
+      "candidate": "O03_ASC_w020_bs128",
+      "status": "completed",
+      "started_at": 1793978012.462152,
+      "completed_epochs": 200,
+      "pid": 44424,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 4693,
+      "T": 500,
+      "updated_at": 1794159283.389906,
+      "device": "mps:0",
+      "epoch_seconds": 906.6630070419051
+    },
+    {
+      "condition": {
+        "id": "O03_DESC_w020_bs128",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.2,
+        "batch_size": 128
+      },
+      "candidate": "O03_DESC_w020_bs128",
+      "status": "completed",
+      "started_at": 1794389958.960106,
+      "completed_epochs": 200,
+      "pid": 71598,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 4693,
+      "T": 50,
+      "updated_at": 1794545951.2745988,
+      "device": "mps:0",
+      "epoch_seconds": 786.6265785000287
+    },
+    {
+      "condition": {
+        "id": "O04_ASC_w040_bs256",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.4,
+        "batch_size": 256
+      },
+      "candidate": "O04_ASC_w040_bs256",
+      "status": "completed",
+      "started_at": 1794546804.628808,
+      "completed_epochs": 200,
+      "pid": 84321,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 2356,
+      "T": 500,
+      "updated_at": 1794625806.222655,
+      "device": "mps:0",
+      "epoch_seconds": 400.590397791937
+    },
+    {
+      "condition": {
+        "id": "O04_DESC_w040_bs256",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.4,
+        "batch_size": 256
+      },
+      "candidate": "O04_DESC_w040_bs256",
+      "status": "completed",
+      "started_at": 1794626048.910115,
+      "completed_epochs": 200,
+      "pid": 93672,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 2356,
+      "T": 50,
+      "updated_at": 1794704608.806746,
+      "device": "mps:0",
+      "epoch_seconds": 395.86047520814463
+    },
+    {
+      "condition": {
+        "id": "O05_ASC_w030_bs128",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.3,
+        "batch_size": 128
+      },
+      "candidate": "O05_ASC_w030_bs128",
+      "status": "completed",
+      "started_at": 1794705293.165657,
+      "completed_epochs": 200,
+      "pid": 4106,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 4693,
+      "T": 500,
+      "updated_at": 1794862353.367483,
+      "device": "mps:0",
+      "epoch_seconds": 791.9652885408141
+    },
+    {
+      "condition": {
+        "id": "O05_DESC_w030_bs128",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.3,
+        "batch_size": 128
+      },
+      "candidate": "O05_DESC_w030_bs128",
+      "status": "completed",
+      "started_at": 1794863781.893425,
+      "completed_epochs": 200,
+      "pid": 16111,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 4693,
+      "T": 50,
+      "updated_at": 1795021122.5867898,
+      "device": "mps:0",
+      "epoch_seconds": 791.936593290884
+    },
+    {
+      "condition": {
+        "id": "O06_ASC_w020_bs512",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.2,
+        "batch_size": 512
+      },
+      "candidate": "O06_ASC_w020_bs512",
+      "status": "completed",
+      "started_at": 1795022271.243823,
+      "completed_epochs": 200,
+      "pid": 28037,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 1178,
+      "T": 500,
+      "updated_at": 1795062341.9030242,
+      "device": "mps:0",
+      "epoch_seconds": 203.44429220771417
+    },
+    {
+      "condition": {
+        "id": "O06_DESC_w020_bs512",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.2,
+        "batch_size": 512
+      },
+      "candidate": "O06_DESC_w020_bs512",
+      "status": "completed",
+      "started_at": 1795063694.787461,
+      "completed_epochs": 200,
+      "pid": 33394,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 1178,
+      "T": 50,
+      "updated_at": 1795103550.95136,
+      "device": "mps:0",
+      "epoch_seconds": 201.62852904107422
+    },
+    {
+      "condition": {
+        "id": "O07_ASC_w040_bs128",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.4,
+        "batch_size": 128
+      },
+      "candidate": "O07_ASC_w040_bs128",
+      "status": "completed",
+      "started_at": 1795105118.573101,
+      "completed_epochs": 200,
+      "pid": 38875,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 4693,
+      "T": 500,
+      "updated_at": 1795261836.535873,
+      "device": "mps:0",
+      "epoch_seconds": 790.19862416666
+    },
+    {
+      "condition": {
+        "id": "O07_DESC_w040_bs128",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.4,
+        "batch_size": 128
+      },
+      "candidate": "O07_DESC_w040_bs128",
+      "status": "completed",
+      "started_at": 1795263611.18652,
+      "completed_epochs": 200,
+      "pid": 49680,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 4693,
+      "T": 50,
+      "updated_at": 1795420121.82418,
+      "device": "mps:0",
+      "epoch_seconds": 788.3877467503771
+    },
+    {
+      "condition": {
+        "id": "O08_ASC_w030_bs512",
+        "family": "ordered",
+        "ordering": "ascending",
+        "w2": 0.3,
+        "batch_size": 512
+      },
+      "candidate": "O08_ASC_w030_bs512",
+      "status": "completed",
+      "started_at": 1795420300.588196,
+      "completed_epochs": 200,
+      "pid": 59497,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 1178,
+      "T": 500,
+      "updated_at": 1795460209.544099,
+      "device": "mps:0",
+      "epoch_seconds": 201.99936224985868
+    },
+    {
+      "condition": {
+        "id": "O08_DESC_w030_bs512",
+        "family": "ordered",
+        "ordering": "descending",
+        "w2": 0.3,
+        "batch_size": 512
+      },
+      "candidate": "O08_DESC_w030_bs512",
+      "status": "completed",
+      "started_at": 1795461724.900596,
+      "completed_epochs": 200,
+      "pid": 64634,
+      "phase": "done",
+      "epoch": 200,
+      "batch": 1178,
+      "T": 50,
+      "updated_at": 1795501479.291748,
+      "device": "mps:0",
+      "epoch_seconds": 202.1682423753664
+    }
+  ],
+  "status": "all_done",
+  "next_condition": null,
+  "pause_automation": true,
+  "new_process_started": false
+}
